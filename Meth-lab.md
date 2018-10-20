@@ -7,6 +7,13 @@ MethLab = exports['bob74_ipl']:GetMethLabObject()
 ```
 ---
 
+## Coordinates
+This interior can be found at:
+
+| X | Y | Z |
+|-----|------|------|
+| 1009.5 | -3196.6 | -38.99682 |
+
 ## Interior Ipls
 Loading Ipls related files in game:  
 ```Lua
