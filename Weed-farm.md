@@ -7,6 +7,13 @@ WeedFarm = exports['bob74_ipl']:GetWeedFarmObject()
 ```
 ---
 
+## Coordinates
+This interior can be found at:
+
+| X | Y | Z |
+|-----|------|------|
+| 1051.491 | -3196.536 | -39.14842 |
+
 ## Interior Ipls
 Loading Ipls related files in game:  
 ```Lua
