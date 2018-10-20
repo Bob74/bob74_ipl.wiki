@@ -128,14 +128,14 @@ Citizen.CreateThread(function()
         Counterfeit.Security.Set(Counterfeit.Security.basic, false)
 
     -- Setting the dryers
-		Counterfeit.Dryer1.Set(Counterfeit.Dryer1.on, false)
-		Counterfeit.Dryer2.Set(Counterfeit.Dryer2.off, false)
-		Counterfeit.Dryer3.Set(Counterfeit.Dryer3.open, false)
+        Counterfeit.Dryer1.Set(Counterfeit.Dryer1.on, false)
+        Counterfeit.Dryer2.Set(Counterfeit.Dryer2.off, false)
+        Counterfeit.Dryer3.Set(Counterfeit.Dryer3.open, false)
         Counterfeit.Dryer4.Set(Counterfeit.Dryer4.on, false)
         
     -- Enabling details
-		Counterfeit.Details.Enable(Counterfeit.Details.chairs, true, false)
-		Counterfeit.Details.Enable(Counterfeit.Details.furnitures, true, false)
+        Counterfeit.Details.Enable(Counterfeit.Details.chairs, true, false)
+        Counterfeit.Details.Enable(Counterfeit.Details.furnitures, true, false)
 
     -- Refreshing the interior to the see the result
         RefreshInterior(Counterfeit.interiorId)
