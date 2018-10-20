@@ -130,7 +130,7 @@ Citizen.CreateThread(function()
                     DocumentForgery.Details.chair4,
                     DocumentForgery.Details.chair5,
                     DocumentForgery.Details.chair6,
-                    DocumentForgery.Details.chair7,				
+                    DocumentForgery.Details.chair7,
                 }true, false)
 
     -- Refreshing the interior to the see the result
