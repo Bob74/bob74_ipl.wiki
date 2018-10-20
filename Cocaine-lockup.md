@@ -70,10 +70,13 @@ Cocaine.Details.Enable(details, state, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| details | Detail(s) to enable or disable | `Cocaine.Details.cokeBasic1`, `Cocaine.Details.cokeBasic2`, `Cocaine.Details.cokeBasic3`, `Cocaine.Details.cokeUpgrade1`, `Cocaine.Details.cokeUpgrade2` |
+| details | Coke on basic table 1 | `Cocaine.Details.cokeBasic1` |
+|  | Coke on basic table 2 | `Cocaine.Details.cokeBasic2` |
+|  | Coke on basic table 3 | `Cocaine.Details.cokeBasic3` |
+|  | Coke on upgraded table 1 | `Cocaine.Details.cokeUpgrade1` |
+|  | Coke on upgraded table 1 | `Cocaine.Details.cokeUpgrade2` |
 | state | Enabled or disabled | `true` or `false` |
 | refresh | Refresh the whole interior | `true` or `false` |
-
 
 # How to use in your own resources
 You can handle and customize the interiors in your own resources using the exported functions:  
