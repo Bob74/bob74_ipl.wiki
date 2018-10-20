@@ -111,12 +111,28 @@ Citizen.CreateThread(function()
     -- Setting the style
         DocumentForgery.Style.Set(DocumentForgery.Style.basic, false)
     
+    -- Setting the equipments
+        DocumentForgery.Style.Set(DocumentForgery.Equipment.basic, false)
+
     -- Setting the security
-        DocumentForgery.Security.Set(DocumentForgery.Security.upgrade, false)
+        DocumentForgery.Security.Set(DocumentForgery.Security.basic, false)
 
     -- Enabling details
         DocumentForgery.Details.Enable(DocumentForgery.Details.production, true, false)
-        
+		DocumentForgery.Details.Enable(DocumentForgery.Details.production, true, false)
+        DocumentForgery.Details.Enable(DocumentForgery.Details.setup, true, false)
+        DocumentForgery.Details.Enable(DocumentForgery.Details.clutter, true, false)
+        -- Adding the chairs
+            DocumentForgery.Details.Enable({
+                    DocumentForgery.Details.chair1,
+                    DocumentForgery.Details.chair2,
+                    DocumentForgery.Details.chair3,
+                    DocumentForgery.Details.chair4,
+                    DocumentForgery.Details.chair5,
+                    DocumentForgery.Details.chair6,
+                    DocumentForgery.Details.chair7,				
+                }true, false)
+
     -- Refreshing the interior to the see the result
         RefreshInterior(DocumentForgery.interiorId)
 end)
