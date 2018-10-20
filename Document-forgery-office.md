@@ -119,7 +119,7 @@ Citizen.CreateThread(function()
 
     -- Enabling details
         DocumentForgery.Details.Enable(DocumentForgery.Details.production, true, false)
-		DocumentForgery.Details.Enable(DocumentForgery.Details.production, true, false)
+        DocumentForgery.Details.Enable(DocumentForgery.Details.production, true, false)
         DocumentForgery.Details.Enable(DocumentForgery.Details.setup, true, false)
         DocumentForgery.Details.Enable(DocumentForgery.Details.clutter, true, false)
         -- Adding the chairs
