@@ -122,7 +122,9 @@ WeedFarm.Details.Enable({WeedFarm.Details.production, WeedFarm.Details.drying, W
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| details | Detail(s) to enable or disable | `WeedFarm.Details.production`, `WeedFarm.Details.drying`, `WeedFarm.Details.chairs` |
+| details | Weed on the tables | `WeedFarm.Details.production` |
+|  | Weed drying on the ceiling | `WeedFarm.Details.drying` |
+|  | Chairs in front of the tables | `WeedFarm.Details.chairs` |
 | state | Enabled or disabled | `true` or `false` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
