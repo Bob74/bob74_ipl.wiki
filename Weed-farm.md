@@ -125,7 +125,7 @@ You can handle and customize the interiors in your own resources using the expor
 
 ```Lua
 Citizen.CreateThread(function()
-    -- Getting the object to interact with the farm
+    -- Getting the object to interact with
         WeedFarm = exports['bob74_ipl']:GetWeedFarmObject()
 
     -- Loading Ipls
