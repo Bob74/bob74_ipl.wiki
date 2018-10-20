@@ -45,7 +45,7 @@ Cocaine.Security.Set(security, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| security | None or upgraded | `Cocaine.Security.none` or `Cocaine.Security.basic` or `Cocaine.Security.upgrade` |
+| security | None, basic or upgraded | `Cocaine.Security.none` or `Cocaine.Security.basic` or `Cocaine.Security.upgrade` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
