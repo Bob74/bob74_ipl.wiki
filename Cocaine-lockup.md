@@ -7,6 +7,13 @@ Cocaine = exports['bob74_ipl']:GetCocaineObject()
 ```
 ---
 
+## Coordinates
+This interior can be found at:
+
+| X | Y | Z |
+|-----|------|------|
+| 1093.6 | -3196.6 | -38.99841 |
+
 ## Interior Ipls
 Loading Ipls related files in game:  
 ```Lua
