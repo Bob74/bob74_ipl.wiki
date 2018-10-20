@@ -1,5 +1,5 @@
 
-# DLC Bikers: Cocaine
+# DLC Bikers: Cocaine lockup
 
 Getting the main object to interact with the interior:  
 ```Lua
