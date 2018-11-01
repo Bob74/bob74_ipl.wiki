@@ -62,9 +62,9 @@ GTAOHouseLow1.Booze.Enable(details, state, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| details | Clothes on the ground, furnitures... | `GTAOHouseLow1.Booze.A` |
-|  | Clothes on the ground, furnitures... | `GTAOHouseLow1.Booze.B` |
-|  | Clothes on the ground, furnitures... | `GTAOHouseLow1.Booze.C` |
+| details | Bottles here and there | `GTAOHouseLow1.Booze.A` |
+|  | Bottles here and there | `GTAOHouseLow1.Booze.B` |
+|  | Bottles here and there | `GTAOHouseLow1.Booze.C` |
 | state | Enabled or disabled | `true` or `false` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
