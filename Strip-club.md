@@ -16,32 +16,30 @@ This interior can be found at:
 ```
 StripClub
   +-- interiorId
-  +-- Details
+  +-- Mess
   |   +-- mess
-  |   +-- Enable(details, state, refresh)
+  |   +-- Enable(state)
   +-- LoadDefault()
 ```
 
 ---
 
-## Details
+## Mess
 Enable or disable some interior related details:  
 ```Lua
-StripClub.Details.Enable(details, state, refresh)
+StripClub.Mess.Enable(state)
 ```
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| details | Add Trevor's mess in the office | `StripClub.Details.mess` |
-| state | Enabled or disabled | `true` or `false` |
-| refresh | Refresh the whole interior | `true` or `false` |
+| state | Enabled or disabled Trevor's mess in the office | `true` or `false` |
 
 ---
 
 # Default values set by  `bob74_ipl`
 ```Lua
 LoadDefault = function()
-    StripClub.Details.Enable(StripClub.Details.mess, false, true)
+    StripClub.Mess.Enable(false)
 end
 ```
 
@@ -54,6 +52,6 @@ Citizen.CreateThread(function()
     StripClub = exports['bob74_ipl']:GetStripClubObject()
 
     -- Enable the mess
-    StripClub.Details.Enable(StripClub.Details.mess, true, true)
+    StripClub.Mess.Enable(true)
 end)
 ```
