@@ -1,5 +1,3 @@
-
-# GTA V: UFO
 Getting the main object to interact with the interior:  
 ```Lua
 UFO = exports['bob74_ipl']:GetUFOObject()
