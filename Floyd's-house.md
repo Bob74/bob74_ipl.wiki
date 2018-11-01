@@ -43,6 +43,12 @@ Floyd.Style.Set(style, refresh)
 | style| Clean or messed up by Trevor | `Floyd.Style.normal` or `Floyd.Style.messedUp` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
+---
+
+Removing the interior's style:  
+```Lua
+FranklinAunt.Style.Clear()
+```
 
 ## Mr. Jam
 Setting Mr. Jam state:  
