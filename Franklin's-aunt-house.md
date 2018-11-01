@@ -69,9 +69,9 @@ FranklinAunt.Details.Enable(details, state, refresh)
 # Default values set by  `bob74_ipl`
 ```Lua
 LoadDefault = function()
-    FranklinAunt.Style.Set(FranklinAunt.Style.empty, false)
-    FranklinAunt.Details.Enable(FranklinAunt.Details.bandana, false, false)
-    FranklinAunt.Details.Enable(FranklinAunt.Details.bag, false, false)
+    FranklinAunt.Style.Set(FranklinAunt.Style.empty)
+    FranklinAunt.Details.Enable(FranklinAunt.Details.bandana, false)
+    FranklinAunt.Details.Enable(FranklinAunt.Details.bag, false)
     RefreshInterior(FranklinAunt.interiorId)
 end
 ```
@@ -85,13 +85,13 @@ Citizen.CreateThread(function()
     FranklinAunt = exports['bob74_ipl']:GetFranklinAuntObject()
 
     -- Franklin hasn't moved yet
-    FranklinAunt.Style.Set(FranklinAunt.Style.franklinStuff, false)
+    FranklinAunt.Style.Set(FranklinAunt.Style.franklinStuff)
 
     -- Bandana on the bed
-    FranklinAunt.Details.Enable(FranklinAunt.Details.bandana, true, false)
+    FranklinAunt.Details.Enable(FranklinAunt.Details.bandana, true)
 
     -- Safari mission bag in the closet
-    FranklinAunt.Details.Enable(FranklinAunt.Details.bag, true, false)
+    FranklinAunt.Details.Enable(FranklinAunt.Details.bag, true)
 
     RefreshInterior(FranklinAunt.interiorId)
 end)
