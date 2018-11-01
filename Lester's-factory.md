@@ -70,22 +70,22 @@ Citizen.CreateThread(function()
     LesterFactory = exports['bob74_ipl']:GetLesterFactoryObject()
 
     -- No blueprint
-    LesterFactory.Details.Enable(LesterFactory.Details.bluePrint, false, false)
+    LesterFactory.Details.Enable(LesterFactory.Details.bluePrint, false)
 
     -- No bag
-    LesterFactory.Details.Enable(LesterFactory.Details.bag, false, false)
+    LesterFactory.Details.Enable(LesterFactory.Details.bag, false)
 
     -- Enable firemans helmets
-    LesterFactory.Details.Enable(LesterFactory.Details.fireMan, true, false)
+    LesterFactory.Details.Enable(LesterFactory.Details.fireMan, true)
 
     -- Enable body armour
-    LesterFactory.Details.Enable(LesterFactory.Details.armour, true, false)
+    LesterFactory.Details.Enable(LesterFactory.Details.armour, true)
 
     -- Enable gasmasks
-    LesterFactory.Details.Enable(LesterFactory.Details.gasMask, true, false)
+    LesterFactory.Details.Enable(LesterFactory.Details.gasMask, true)
 
     -- No janitor stuff
-    LesterFactory.Details.Enable(LesterFactory.Details.janitorStuff, false, false)
+    LesterFactory.Details.Enable(LesterFactory.Details.janitorStuff, false)
 
     RefreshInterior(LesterFactory.interiorId)
 end)
