@@ -66,8 +66,8 @@ Floyd.MrJam.Set(mrJam, refresh)
 # Default values set by  `bob74_ipl`
 ```Lua
 LoadDefault = function()
-    Floyd.Style.Set(Floyd.Style.normal, false)
-    Floyd.MrJam.Set(Floyd.MrJam.normal, false)
+    Floyd.Style.Set(Floyd.Style.normal)
+    Floyd.MrJam.Set(Floyd.MrJam.normal)
     RefreshInterior(Floyd.interiorId)
 end
 ```
@@ -81,10 +81,10 @@ Citizen.CreateThread(function()
     Floyd = exports['bob74_ipl']:GetFloydObject()
 
     -- Messed up house
-    Floyd.Style.Set(Floyd.Style.messedUp, false)
+    Floyd.Style.Set(Floyd.Style.messedUp)
 
     -- Messed up Mr Jam
-    Floyd.MrJam.Set(Floyd.MrJam.jammed, false)
+    Floyd.MrJam.Set(Floyd.MrJam.jammed)
 
     RefreshInterior(Floyd.interiorId)
 end)
