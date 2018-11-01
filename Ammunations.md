@@ -27,7 +27,7 @@ LoadDefault = function()
 end
 ```
 
-# How to use in your own resources
+# Example: How to use in your own resources
 You can handle and customize the interiors in your own resources using the exported functions:  
 
 ```Lua
