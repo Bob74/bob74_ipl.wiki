@@ -40,9 +40,22 @@ Floyd.Style.Set(style, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| details| Clean or messed up by Trevor | `Floyd.Style.normal` or `Floyd.Style.messedUp` |
+| style| Clean or messed up by Trevor | `Floyd.Style.normal` or `Floyd.Style.messedUp` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
+
+## Mr Jam
+Setting the interior's style:  
+```Lua
+Floyd.MrJam.Set(mrJam, refresh)
+```
+
+|Parameter | Description |Valid values |
+|-----|------|------|
+| mrJam| Clean or messed up or messed up on the table | `Floyd.MrJam.normal` or `Floyd.MrJam.jammed` or `Floyd.MrJam.jammedOnTable` |
+| refresh | Refresh the whole interior | `true` or `false` |
+
+---
 
 # Default values set by  `bob74_ipl`
 ```Lua
