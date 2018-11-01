@@ -7,6 +7,7 @@
   * [Graffitis](https://github.com/Bob74/bob74_ipl/wiki/Graffitis)
   * [Lester's factory](https://github.com/Bob74/bob74_ipl/wiki/Lester's-factory)
   * [Michael's house](https://github.com/Bob74/bob74_ipl/wiki/Michael's-house)
+  * [North Yankton](https://github.com/Bob74/bob74_ipl/wiki/North-Yankton)
 * DLC: Bikers
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Cocaine-lockup)
   * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Meth-lab)
