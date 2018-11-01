@@ -48,7 +48,7 @@ FranklinAunt.Style.Set(style, refresh)
 
 Removing the interior's style:  
 ```Lua
-FranklinAunt.Style.Clear()
+FranklinAunt.Style.Clear(refresh)
 ```
 
 ## Details
