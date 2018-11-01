@@ -45,12 +45,12 @@ You can handle and customize the interiors in your own resources using the expor
 ```Lua
 Citizen.CreateThread(function()
     -- Getting the object to interact with
-        Ammunations = exports['bob74_ipl']:GetAmmunationsObject()
+    Ammunations = exports['bob74_ipl']:GetAmmunationsObject()
 
-        -- No hooks in ammunations
-        Ammunations.Details.Enable(Ammunations.Details.hooks, false, true)
+    -- No hooks in ammunations
+    Ammunations.Details.Enable(Ammunations.Details.hooks, false, true)
 
-        -- Hook enabled in gun clubs
-        Ammunations.Details.Enable(Ammunations.Details.hooksClub, true, true)
+    -- Hook enabled in gun clubs
+    Ammunations.Details.Enable(Ammunations.Details.hooksClub, true, true)
 end)
 ```
