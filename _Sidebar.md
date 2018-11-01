@@ -8,6 +8,10 @@
   * [Lester's factory](https://github.com/Bob74/bob74_ipl/wiki/Lester's-factory)
   * [Michael's house](https://github.com/Bob74/bob74_ipl/wiki/Michael's-house)
   * [North Yankton](https://github.com/Bob74/bob74_ipl/wiki/North-Yankton)
+  * [Red carpet](https://github.com/Bob74/bob74_ipl/wiki/Red-carpet)
+  * [Simeon](https://github.com/Bob74/bob74_ipl/wiki/Simeon)
+  * [Strip club](https://github.com/Bob74/bob74_ipl/wiki/Strip-club)
+  * [UFO](https://github.com/Bob74/bob74_ipl/wiki/UFO)
 * DLC: Bikers
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Cocaine-lockup)
   * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Meth-lab)
