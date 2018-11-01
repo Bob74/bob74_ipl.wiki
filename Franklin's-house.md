@@ -99,12 +99,12 @@ FranklinAunt.Details.Enable(details, state, refresh)
 # Default values set by  `bob74_ipl`
 ```Lua
 LoadDefault = function()
-    Franklin.Style.Set(Franklin.Style.empty, false)
-    Franklin.GlassDoor.Set(Franklin.GlassDoor.opened, false)
-    Franklin.Details.Enable(Franklin.Details.flyer, false, false)
-    Franklin.Details.Enable(Franklin.Details.tux, false, false)
-    Franklin.Details.Enable(Franklin.Details.tshirt, false, false)
-    Franklin.Details.Enable(Franklin.Details.bong, false, false)
+    Franklin.Style.Set(Franklin.Style.empty)
+    Franklin.GlassDoor.Set(Franklin.GlassDoor.opened)
+    Franklin.Details.Enable(Franklin.Details.flyer, false)
+    Franklin.Details.Enable(Franklin.Details.tux, false)
+    Franklin.Details.Enable(Franklin.Details.tshirt, false)
+    Franklin.Details.Enable(Franklin.Details.bong, false)
     RefreshInterior(Franklin.interiorId)
 end
 ```
@@ -118,22 +118,22 @@ Citizen.CreateThread(function()
     Franklin = exports['bob74_ipl']:GetFranklinObject()
 
     -- Franklin's stuff
-    Franklin.Style.Set(Franklin.Style.settled, false)
+    Franklin.Style.Set(Franklin.Style.settled)
 
     -- Closed glass door in the bedroom
-    Franklin.GlassDoor.Set(Franklin.GlassDoor.closed, false)
+    Franklin.GlassDoor.Set(Franklin.GlassDoor.closed)
 
     -- Mountain flyer on the kitchen counter
-    Franklin.Details.Enable(Franklin.Details.flyer, true, false)
+    Franklin.Details.Enable(Franklin.Details.flyer, true)
 
     -- Tuxedo suit in the wardrobe
-    Franklin.Details.Enable(Franklin.Details.tux, true, false)
+    Franklin.Details.Enable(Franklin.Details.tux, true)
 
     -- "I <3 LS" tshirt on the bed
-    Franklin.Details.Enable(Franklin.Details.tshirt, true, false)
+    Franklin.Details.Enable(Franklin.Details.tshirt, true)
 
     -- Bong on the table
-    Franklin.Details.Enable(Franklin.Details.bong, true, false)
+    Franklin.Details.Enable(Franklin.Details.bong, true)
 
     RefreshInterior(Franklin.interiorId)
 end)
