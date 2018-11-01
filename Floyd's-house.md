@@ -59,14 +59,14 @@ You can handle and customize the interiors in your own resources using the expor
 ```Lua
 Citizen.CreateThread(function()
     -- Getting the object to interact with
-        Floyd = exports['bob74_ipl']:GetFloydObject()
+    Floyd = exports['bob74_ipl']:GetFloydObject()
 
-        -- Messed up house
-        Floyd.Style.Set(Floyd.Style.messedUp, false)
+    -- Messed up house
+    Floyd.Style.Set(Floyd.Style.messedUp, false)
 
-        -- Messed up Mr Jam
-        Floyd.MrJam.Set(Floyd.MrJam.jammed, false)
+    -- Messed up Mr Jam
+    Floyd.MrJam.Set(Floyd.MrJam.jammed, false)
 
-        RefreshInterior(Floyd.interiorId)
+    RefreshInterior(Floyd.interiorId)
 end)
 ```
