@@ -1,6 +1,3 @@
-
-# GTA V: Graffitis
-
 Getting the main object to interact with the interior:  
 ```Lua
 Graffitis = exports['bob74_ipl']:GetGraffitisObject()
