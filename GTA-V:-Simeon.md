@@ -1,5 +1,3 @@
-
-# GTA V: Simeon
 Getting the main object to interact with the interior:  
 ```Lua
 Simeon = exports['bob74_ipl']:GetSimeonObject()
