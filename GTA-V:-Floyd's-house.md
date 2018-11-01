@@ -1,5 +1,3 @@
-
-# GTA V: Floyd's house
 Getting the main object to interact with the interior:  
 ```Lua
 Floyd = exports['bob74_ipl']:GetFloydObject()
