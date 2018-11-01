@@ -32,7 +32,7 @@ StripClub.Details.Enable(details, state, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| details | DESCRIPTION_HERE | `StripClub.Details.mess` |
+| details | Add Trevor's mess in the office | `StripClub.Details.mess` |
 | state | Enabled or disabled | `true` or `false` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
