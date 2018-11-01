@@ -1,5 +1,3 @@
-
-# GTA V: Ammunations
 Getting the main object to interact with the interior:  
 ```Lua
 Ammunations = exports['bob74_ipl']:GetAmmunationsObject()
