@@ -1,6 +1,3 @@
-
-# GTA Online: High end houses
-
 GTA online high end houses are all handled the same way. There are 8 of them, from `GTAOHouseHi1` to `GTAOHouseHi8`.
 I will be using `GTAOHouseHi1` as an example in this documentation. Replace it with the house you need.
 
