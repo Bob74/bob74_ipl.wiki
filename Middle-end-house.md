@@ -22,12 +22,12 @@ GTAOHouseMid1
   |   +-- B
   |   +-- C
   |   +-- Enable(details, state, refresh)
- +-- Booze
+  +-- Booze
   |   +-- A
   |   +-- B
   |   +-- C
   |   +-- Enable(details, state, refresh)
- +-- Smoke
+  +-- Smoke
   |   +-- none
   |   +-- stage1
   |   +-- stage2
