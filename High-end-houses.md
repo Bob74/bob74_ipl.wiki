@@ -39,12 +39,12 @@ GTAOHouseHi1
   |   +-- B
   |   +-- C
   |   +-- Enable(details, state, refresh)
- +-- Booze
+  +-- Booze
   |   +-- A
   |   +-- B
   |   +-- C
   |   +-- Enable(details, state, refresh)
- +-- Smoke
+  +-- Smoke
   |   +-- A
   |   +-- B
   |   +-- C
