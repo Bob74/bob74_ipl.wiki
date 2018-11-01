@@ -1,5 +1,3 @@
-
-# GTA V: Franklin's house
 Getting the main object to interact with the interior:  
 ```Lua
 Franklin = exports['bob74_ipl']:GetFranklinObject()
