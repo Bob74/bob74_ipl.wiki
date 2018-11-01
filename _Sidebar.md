@@ -1,6 +1,10 @@
 * [Home](https://github.com/Bob74/bob74_ipl/wiki)
 * [GTA V]
   * [Ammunations](https://github.com/Bob74/bob74_ipl/wiki/Ammunations)
+  * [Floyd's house](https://github.com/Bob74/bob74_ipl/wiki/Floyd's-house)
+  * [Franklin's aunt house](https://github.com/Bob74/bob74_ipl/wiki/Franklin's-aunt-house)
+  * [Franklin's house](https://github.com/Bob74/bob74_ipl/wiki/Franklin's-house)
+
 * [DLC: Bikers]
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Cocaine-lockup)
   * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Meth-lab)
