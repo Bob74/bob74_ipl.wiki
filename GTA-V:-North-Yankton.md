@@ -1,5 +1,3 @@
-
-# GTA V: North Yankton
 Getting the main object to interact with the interior:  
 ```Lua
 NorthYankton = exports['bob74_ipl']:GetNorthYanktonObject()
