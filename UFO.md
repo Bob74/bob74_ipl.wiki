@@ -46,11 +46,9 @@ UFO.Zancudo.Enable(state)
 
 # Default values set by  `bob74_ipl`
 ```Lua
-LoadDefault = function()
-    UFO.Hippie.Enable(false)
-    UFO.Chiliad.Enable(false)
-    UFO.Zancudo.Enable(false)
-end
+UFO.Hippie.Enable(false)
+UFO.Chiliad.Enable(false)
+UFO.Zancudo.Enable(false)
 ```
 
 # Example: How to use in your own resources
