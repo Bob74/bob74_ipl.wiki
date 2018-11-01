@@ -1,5 +1,5 @@
 
-# GTA V: Michael's house
+# GTA V: Michael
 Getting the main object to interact with the interior:  
 ```Lua
 Michael = exports['bob74_ipl']:GetMichaelObject()
@@ -114,13 +114,13 @@ Michael.Details.Enable(details, state, refresh)
 ```Lua
 LoadDefault = function()
     Michael.Garage.Enable(Michael.Garage.scuba, false, true)
-    Michael.Style.Set(Michael.Style.normal, false)
-    Michael.Bed.Set(Michael.Bed.tidy, false)
-    Michael.Details.Enable(Michael.Details.moviePoster, false, false)
-    Michael.Details.Enable(Michael.Details.fameShamePoste, false, false)
-    Michael.Details.Enable(Michael.Details.spyGlasses, false, false)
-    Michael.Details.Enable(Michael.Details.planeTicket, false, false)
-    Michael.Details.Enable(Michael.Details.bugershot, false, false)
+    Michael.Style.Set(Michael.Style.normal)
+    Michael.Bed.Set(Michael.Bed.tidy)
+    Michael.Details.Enable(Michael.Details.moviePoster, false)
+    Michael.Details.Enable(Michael.Details.fameShamePoste, false)
+    Michael.Details.Enable(Michael.Details.spyGlasses, false)
+    Michael.Details.Enable(Michael.Details.planeTicket, false)
+    Michael.Details.Enable(Michael.Details.bugershot, false)
     RefreshInterior(Michael.interiorId)
 end
 ```
@@ -137,25 +137,25 @@ Citizen.CreateThread(function()
     Michael.Garage.Enable(Michael.Garage.scuba, false, true)
 
     -- Set the house to messy (after the family left)
-    Michael.Style.Set(Michael.Style.moved, false)
+    Michael.Style.Set(Michael.Style.moved)
 
     -- Set the bed to messy too
-    Michael.Bed.Set(Michael.Bed.messy, false)
+    Michael.Bed.Set(Michael.Bed.messy)
 
     -- Enable Michael's movie poster upstair
-    Michael.Details.Enable(Michael.Details.moviePoster, true, false)
+    Michael.Details.Enable(Michael.Details.moviePoster, true)
 
     -- Enable Fame or Shame poster in Tracey's rorm
-    Michael.Details.Enable(Michael.Details.fameShamePoste, true, false)
+    Michael.Details.Enable(Michael.Details.fameShamePoste, true)
 
     -- Enable spyglasses on Michael's bedroom shelf
-    Michael.Details.Enable(Michael.Details.spyGlasses, true, false)
+    Michael.Details.Enable(Michael.Details.spyGlasses, true)
 
     -- Plane tickets on the shelf in the corridor
-    Michael.Details.Enable(Michael.Details.planeTicket, true, false)
+    Michael.Details.Enable(Michael.Details.planeTicket, true)
 
     -- Put burger shots bags and cup in the kitchen
-    Michael.Details.Enable(Michael.Details.bugershot, true, false)
+    Michael.Details.Enable(Michael.Details.bugershot, true)
     
     RefreshInterior(Michael.interiorId)
 
