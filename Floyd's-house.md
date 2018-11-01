@@ -47,7 +47,7 @@ Floyd.Style.Set(style, refresh)
 
 Removing the interior's style:  
 ```Lua
-FranklinAunt.Style.Clear()
+Floyd.Style.Clear()
 ```
 
 ## Mr. Jam
