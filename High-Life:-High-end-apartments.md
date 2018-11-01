@@ -1,6 +1,3 @@
-
-# DLC High Life: High end apartments
-
 High life's apartments are all handled the same way. There are 6 of them, from `HLApartment1` to `HLApartment6`.
 I will be using `HLApartment1` as an example in this documentation. Replace it with the house you need.
 
