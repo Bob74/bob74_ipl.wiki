@@ -11,9 +11,9 @@ Ammunations
   +-- ammunationsId
   +-- gunclubsId
   +-- Details
-  |   +-- hooks
-  |   +-- hooksClub
-  |   +-- Enable(details, state, refresh)
+      +-- hooks
+      +-- hooksClub
+      +-- Enable(details, state, refresh)
 ```
 
 ---
