@@ -1,5 +1,3 @@
-
-# GTA V: Franklin's aunt house
 Getting the main object to interact with the interior:  
 ```Lua
 FranklinAunt = exports['bob74_ipl']:GetFranklinAuntObject()
