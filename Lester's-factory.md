@@ -1,5 +1,5 @@
 
-# GTA V: Lester's Factory
+# GTA V: Lester's factory
 Getting the main object to interact with the interior:  
 ```Lua
 LesterFactory = exports['bob74_ipl']:GetLesterFactoryObject()
