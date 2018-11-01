@@ -12,6 +12,11 @@
   * [Simeon](https://github.com/Bob74/bob74_ipl/wiki/Simeon)
   * [Strip club](https://github.com/Bob74/bob74_ipl/wiki/Strip-club)
   * [UFO](https://github.com/Bob74/bob74_ipl/wiki/UFO)
+* GTA Online
+  * [High end apartments](https://github.com/Bob74/bob74_ipl/wiki/High-end-apartments)
+  * [High end houses](https://github.com/Bob74/bob74_ipl/wiki/High-end-houses)
+  * [Middle end house](https://github.com/Bob74/bob74_ipl/wiki/Middle-end-house)
+  * [Low end house](https://github.com/Bob74/bob74_ipl/wiki/Low-end-house)
 * DLC: Bikers
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Cocaine-lockup)
   * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Meth-lab)
