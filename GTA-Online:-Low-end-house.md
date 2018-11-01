@@ -1,6 +1,3 @@
-
-# GTA Online: Low end house
-
 Getting the main object to interact with the interior:  
 ```Lua
 GTAOHouseLow1 = exports['bob74_ipl']:GetGTAOHouseLow1Object()
