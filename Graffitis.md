@@ -16,6 +16,15 @@ These ipls can be found at:
 | 2697.32 | 3162.18 | 58.1 |
 | 2119.12 | 3058.21 | 53.25 |
 
+## Object structure
+```
+Graffitis
+  +-- ipl
+  +-- Enable(state)
+```
+
+---
+
 ## Enable/Disable
 Enable or disable ipl files in game:  
 ```Lua
