@@ -13,11 +13,12 @@
   * [Strip club](https://github.com/Bob74/bob74_ipl/wiki/Strip-club)
   * [UFO](https://github.com/Bob74/bob74_ipl/wiki/UFO)
 * GTA Online
-  * [High end apartments](https://github.com/Bob74/bob74_ipl/wiki/High-end-apartments)
-  * [High end houses](https://github.com/Bob74/bob74_ipl/wiki/High-end-houses)
-  * [Middle end house](https://github.com/Bob74/bob74_ipl/wiki/Middle-end-house)
-  * [Low end house](https://github.com/Bob74/bob74_ipl/wiki/Low-end-house)
+  * [GTA Online: High end apartments](https://github.com/Bob74/bob74_ipl/wiki/GTA-Online:-High-end-apartments)
+  * [GTA Online: High end houses](https://github.com/Bob74/bob74_ipl/wiki/GTA-Online:-High-end-houses)
+  * [GTA Online: Middle end house](https://github.com/Bob74/bob74_ipl/wiki/GTA-Online:-Middle-end-house)
+  * [GTA Online: Low end house](https://github.com/Bob74/bob74_ipl/wiki/GTA-Online:-Low-end-house)
 * DLC: High life
+  * [High Life - High end apartments](https://github.com/Bob74/bob74_ipl/wiki/High-Life---High-end-apartments)
 * DLC: Heists
 * DLC: Executives & Other Criminals
 * DLC: Finance & Felony
