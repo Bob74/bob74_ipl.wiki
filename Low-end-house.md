@@ -77,10 +77,10 @@ GTAOHouseLow1.Smoke.Set(smoke, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| smoke | No cigarets added | `GTAOHouseLow1.Smoke.none` |
-| | A bit of cigarets and empty ashtrays | `GTAOHouseLow1.Smoke.stage1` |
-| | More cigarets and used ashtrays | `GTAOHouseLow1.Smoke.stage2` |
-| | Lot of cigarets and full ashtrays | `GTAOHouseLow1.Smoke.stage3` |
+| smoke | No cigarettes added | `GTAOHouseLow1.Smoke.none` |
+| | A bit of cigarettes and empty ashtrays | `GTAOHouseLow1.Smoke.stage1` |
+| | More cigarettes and used ashtrays | `GTAOHouseLow1.Smoke.stage2` |
+| | Lot of cigarettes and full ashtrays | `GTAOHouseLow1.Smoke.stage3` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
@@ -116,7 +116,7 @@ Citizen.CreateThread(function()
     -- Enable a bit of booze bottles
     GTAOHouseLow1.Booze.Enable(GTAOHouseLow1.Booze.A, false)
 
-    -- Maximum amount of cigarets
+    -- Maximum amount of cigarettes
     GTAOHouseLow1.Smoke.Set(GTAOHouseLow1.Smoke.stage3, false)
     RefreshInterior(GTAOHouseLow1.interiorId)
 end)
