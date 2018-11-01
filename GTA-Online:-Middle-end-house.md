@@ -1,6 +1,3 @@
-
-# GTA Online: Middle end house
-
 Getting the main object to interact with the interior:  
 ```Lua
 GTAOHouseMid1 = exports['bob74_ipl']:GetGTAOHouseMid1Object()
