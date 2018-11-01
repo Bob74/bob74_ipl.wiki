@@ -44,8 +44,8 @@ Floyd.Style.Set(style, refresh)
 | refresh | Refresh the whole interior | `true` or `false` |
 
 
-## Mr Jam
-Setting the interior's style:  
+## Mr. Jam
+Setting the Mr. Jam style:  
 ```Lua
 Floyd.MrJam.Set(mrJam, refresh)
 ```
