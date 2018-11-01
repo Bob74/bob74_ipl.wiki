@@ -32,7 +32,7 @@ StripClub.Mess.Enable(state)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| state | Enabled or disabled Trevor's mess in the office | `true` or `false` |
+| state | Enable or disable Trevor's mess in the office | `true` or `false` |
 
 ---
 
