@@ -45,7 +45,7 @@ Floyd.Style.Set(style, refresh)
 
 
 ## Mr. Jam
-Setting the Mr. Jam style:  
+Setting the Mr. Jam state:  
 ```Lua
 Floyd.MrJam.Set(mrJam, refresh)
 ```
