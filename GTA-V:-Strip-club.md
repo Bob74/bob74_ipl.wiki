@@ -1,5 +1,3 @@
-
-# GTA V: Strip club
 Getting the main object to interact with the interior:  
 ```Lua
 StripClub = exports['bob74_ipl']:GetStripClubObject()
