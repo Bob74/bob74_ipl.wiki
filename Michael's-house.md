@@ -1,5 +1,5 @@
 
-# GTA V: Michael
+# GTA V: Michael's house
 Getting the main object to interact with the interior:  
 ```Lua
 Michael = exports['bob74_ipl']:GetMichaelObject()
