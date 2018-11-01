@@ -1,5 +1,3 @@
-
-# GTA V: Red carpet
 Getting the main object to interact with the interior:  
 ```Lua
 RedCarpet = exports['bob74_ipl']:GetRedCarpetObject()
