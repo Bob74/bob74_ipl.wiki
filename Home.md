@@ -1,7 +1,9 @@
 Welcome to the bob74_ipl wiki!
 
-- Refresh interior
+- Refresh interior:
+
 False by default
+
 
 - Enabling multiples props at once: 
  
