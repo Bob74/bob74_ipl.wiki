@@ -4,6 +4,18 @@ Getting the main object to interact with the interior:
 ```Lua
 Ammunations = exports['bob74_ipl']:GetAmmunationsObject()
 ```
+
+## Object structure
+```
+Ammunations
+  +-- ammunationsId
+  +-- gunclubsId
+  +-- Details
+  |   +-- hooks
+  |   +-- hooksClub
+  |   +-- Enable(details, state, refresh)
+```
+
 ---
 
 ## Hooks
