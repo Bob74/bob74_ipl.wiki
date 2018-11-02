@@ -78,7 +78,7 @@ Simeon.Shutter.Clear(refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     Simeon.Ipl.Interior.Load()
