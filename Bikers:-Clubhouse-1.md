@@ -205,12 +205,12 @@ BikerClubhouse1.GunLocker.Set(locker, refresh)
 ## ModBooth
 Setting the mod booth state:  
 ```Lua
-BikerClubhouse1.ModBooth.Set(locker, refresh)
+BikerClubhouse1.ModBooth.Set(mod, refresh)
 ```
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| locker | No mod booth | `BikerClubhouse1.ModBooth.none` |
+| mod | No mod booth | `BikerClubhouse1.ModBooth.none` |
 | | Clutter | `BikerClubhouse1.ModBooth.off` |
 | | Mod booth | `BikerClubhouse1.ModBooth.on` |
 | refresh | Refresh the whole interior | `true` or `false` |
