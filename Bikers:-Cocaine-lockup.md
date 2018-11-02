@@ -97,7 +97,7 @@ BikerCocaine.Details.Enable(details, state, refresh)
 | | Stuff on the upgraded table 2 | `BikerCocaine.Details.cokeUpgrade2` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     BikerCocaine.Ipl.Interior.Load()
