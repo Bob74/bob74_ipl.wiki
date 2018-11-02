@@ -118,7 +118,7 @@ ExecApartment1.Smoke.Set(smoke, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     ExecApartment1.Style.Set(ExecApartment1.Style.Theme.modern, true)
