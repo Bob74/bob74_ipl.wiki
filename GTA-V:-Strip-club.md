@@ -34,7 +34,7 @@ StripClub.Mess.Enable(state)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     StripClub.Mess.Enable(false)
