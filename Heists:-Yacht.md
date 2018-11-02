@@ -1,5 +1,3 @@
-
-# Heists: Yacht
 Getting the main object to interact with the interior:  
 ```Lua
 HeistYacht = exports['bob74_ipl']:GetHeistYachtObject()
