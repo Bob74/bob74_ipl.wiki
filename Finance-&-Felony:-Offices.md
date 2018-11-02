@@ -185,7 +185,7 @@ FinanceOffice1.Booze.Set(booze, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     FinanceOffice1.Style.Set(FinanceOffice1.Style.Theme.polished, true)
