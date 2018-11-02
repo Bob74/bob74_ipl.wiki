@@ -46,7 +46,7 @@ LesterFactory.Details.Enable(details, state, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     LesterFactory.Details.Enable(LesterFactory.Details.bluePrint, false)
