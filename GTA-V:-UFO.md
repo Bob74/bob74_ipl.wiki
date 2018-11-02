@@ -42,7 +42,7 @@ UFO.Zancudo.Enable(state)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 UFO.Hippie.Enable(false)
 UFO.Chiliad.Enable(false)
