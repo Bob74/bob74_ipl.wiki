@@ -2,7 +2,6 @@ Getting the main object to interact with the interior:
 ```Lua
 BikerCocaine = exports['bob74_ipl']:GetBikerCocaineObject()
 ```
----
 
 ## Coordinates
 This interior can be found at:
