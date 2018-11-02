@@ -47,6 +47,17 @@ HLApartment1
 ```
 
 ---
+## Interior Ipls
+Loading Ipls related files in game:  
+```Lua
+HLApartment1.Ipl.Interior.Load()
+```
+---
+
+Removing Ipls from game:  
+```Lua
+HLApartment1.Ipl.Interior.Remove()
+```
 
 ## Strip
 Setting the interior's strip-tease clothes:  
