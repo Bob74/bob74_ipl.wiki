@@ -97,13 +97,12 @@ BikerCocaine.Details.Enable(details, state, refresh)
 | | Stuff on the upgraded table 2 | `BikerCocaine.Details.cokeUpgrade2` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
-
 # Default values set by  `bob74_ipl`
 ```Lua
 LoadDefault = function()
     BikerCocaine.Ipl.Interior.Load()
-    BikerCocaine.Style.Set(BikerCocaine.Style.basic, false)
-    BikerCocaine.Security.Set(BikerCocaine.Security.none, false, false)
+    BikerCocaine.Style.Set(BikerCocaine.Style.basic)
+    BikerCocaine.Security.Set(BikerCocaine.Security.none)
     RefreshInterior(BikerCocaine.interiorId)
 end
 ```
@@ -117,13 +116,13 @@ Citizen.CreateThread(function()
     BikerCocaine = exports['bob74_ipl']:GetBikerCocaineObject()
 
     -- Setting the style
-    BikerCocaine.Style.Set(BikerCocaine.Style.basic, false)
+    BikerCocaine.Style.Set(BikerCocaine.Style.basic)
     
     -- Setting the security
-    BikerCocaine.Security.Set(BikerCocaine.Security.basic, false)
+    BikerCocaine.Security.Set(BikerCocaine.Security.basic)
 
     -- Enabling details
-    BikerCocaine.Details.Enable({BikerCocaine.Details.cokeBasic1, BikerCocaine.Details.cokeBasic2, BikerCocaine.Details.cokeBasic3}, true, false)
+    BikerCocaine.Details.Enable({BikerCocaine.Details.cokeBasic1, BikerCocaine.Details.cokeBasic2, BikerCocaine.Details.cokeBasic3}, true)
         
     -- Refreshing the interior to the see the result
     RefreshInterior(BikerCocaine.interiorId)
