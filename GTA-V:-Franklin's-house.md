@@ -83,7 +83,7 @@ Enable or disable some interior related details:
 FranklinAunt.Details.Enable(details, state, refresh)
 ```
 
-|Parameter | Description |Valid values |
+|Parameter | Description | Valid values |
 |-----|------|------|
 | details |Mountain flyer on the kitchen counter | `Franklin.Details.flyer` |
 | | Tuxedo suit in the wardrobe | `Franklin.Details.tux` |
@@ -94,7 +94,7 @@ FranklinAunt.Details.Enable(details, state, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     Franklin.Style.Set(Franklin.Style.empty)
