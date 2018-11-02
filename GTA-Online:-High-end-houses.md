@@ -97,7 +97,7 @@ GTAOHouseHi1.Booze.Enable(details, state, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     GTAOHouseHi1.Strip.Enable({GTAOHouseHi1.Strip.A, GTAOHouseHi1.Strip.B, GTAOHouseHi1.Strip.C}, false)
