@@ -35,7 +35,7 @@ Graffitis.Enable(state)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
     Graffitis.Enable(true)
 ```
