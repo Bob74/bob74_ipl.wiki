@@ -168,7 +168,7 @@ BikerCounterfeit.Details.Enable(details, state, refresh)
 | state | Enabled or disabled | `true` or `false` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     BikerCounterfeit.Ipl.Interior.Load()
