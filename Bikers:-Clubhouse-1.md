@@ -353,7 +353,7 @@ Citizen.CreateThread(function()
     BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.brave)
 
     -- Enabling gun locker
-    BikerClubhouse1.GunLocker.Set(BikerClubhouse1.GunLocker.none)
+    BikerClubhouse1.GunLocker.Set(BikerClubhouse1.GunLocker.on)
 
     -- Enabling mod booth
     BikerClubhouse1.ModBooth.Set(BikerClubhouse1.ModBooth.on)
