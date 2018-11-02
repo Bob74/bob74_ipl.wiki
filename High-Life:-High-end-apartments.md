@@ -105,7 +105,7 @@ HLApartment1.Booze.Enable(details, state, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     HLApartment1.Ipl.Interior.Load()
