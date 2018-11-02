@@ -108,7 +108,7 @@ Michael.Details.Enable(details, state, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     Michael.Garage.Enable(Michael.Garage.scuba, false, true)
