@@ -65,16 +65,10 @@ Simeon.Shutter.Set(shutter, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
+| shutter | No garage shutter | `Simeon.Shutter.none` |
 | shutter | Garage shutter is opened | `Simeon.Shutter.opened` |
 | | Garage shutter is closed | `Simeon.Shutter.closed` |
 | refresh | Refresh the whole interior | `true` or `false` |
-
----
-
-Removing the shutter state:  
-```Lua
-Simeon.Shutter.Clear(refresh)
-```
 
 ---
 
