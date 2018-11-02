@@ -4,7 +4,7 @@ RedCarpet = exports['bob74_ipl']:GetRedCarpetObject()
 ```
 
 ## Coordinates
-This interior can be found at:  
+This ipl can be found at:  
 
 | X | Y | Z |
 |-----|-----|-----|
