@@ -49,10 +49,10 @@ BikerClubhouse1
   |   +-- none
   |   +-- rideFree
   |   +-- mods
+  |   +-- mods2
   |   +-- brave
   |   +-- fist
   |   +-- forest
-  |   +-- mods2
   |   +-- rideForever
   |   +-- heart
   |   +-- route68
@@ -164,6 +164,27 @@ BikerClubhouse1.Decoration.Set(deco, refresh)
 |-----|------|------|
 | deco | Decoration style | `BikerClubhouse1.Decoration.A` |
 | | Decoration style | `BikerClubhouse1.Decoration.B` |
+| refresh | Refresh the whole interior | `true` or `false` |
+
+
+## Mural
+Setting the painting on the wall:  
+```Lua
+BikerClubhouse1.Mural.Set(mural, refresh)
+```
+
+|Parameter | Description |Valid values |
+|-----|------|------|
+| mural | No painting | `BikerClubhouse1.Mural.none` |
+| | Ride free | `BikerClubhouse1.Mural.rideFree` |
+| | Mods | `BikerClubhouse1.Mural.mods` |
+| | Mods2 | `BikerClubhouse1.Mural.mods2` |
+| | Brave | `BikerClubhouse1.Mural.brave` |
+| | Fist | `BikerClubhouse1.Mural.fist` |
+| | Forest | `BikerClubhouse1.Mural.forest` |
+| | Ride forever | `BikerClubhouse1.Mural.rideForever` |
+| | Heart | `BikerClubhouse1.Mural.heart` |
+| | Route68 | `BikerClubhouse1.Mural.route68` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 
