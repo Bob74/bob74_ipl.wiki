@@ -20,8 +20,13 @@
 * DLC: High life
   * [High end apartments](https://github.com/Bob74/bob74_ipl/wiki/High-Life:-High-end-apartments)
 * DLC: Heists
+  * [Aircraft carrier](https://github.com/Bob74/bob74_ipl/wiki/Heists:-Carrier)
+  * [Yacht](https://github.com/Bob74/bob74_ipl/wiki/Heists:-Yacht)
 * DLC: Executives & Other Criminals
+  * [Penthouses](https://github.com/Bob74/bob74_ipl/wiki/Executives-&-Other-Criminals:-Penthouses)
 * DLC: Finance & Felony
+  * [Offices](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Offices)
+  * Warehouses
 * DLC: Bikers
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Cocaine-lockup)
   * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Meth-lab)
@@ -31,7 +36,7 @@
   * [Clubhouses]()
 * DLC: Import/Export
 * DLC: Gunrunning
-* DLC: Suggler's Run
+* DLC: Smuggler's Run
 * DLC: The Doomsday Heist
 * DLC: After Hours
   * Waiting for FiveM support
