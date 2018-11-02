@@ -1,5 +1,5 @@
 GTA online high end apartments are all handled the same way. There are 2 of them, `GTAOApartmentHi1` and `GTAOApartmentHi2`.
-I will be using `GTAOApartmentHi1` as an example in this documentation. Replace it with the house you need.
+I will be using `GTAOApartmentHi1` as an example in this documentation. Replace it with the one you need.
 
 Getting the main object to interact with the interior:  
 ```Lua
