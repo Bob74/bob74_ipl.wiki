@@ -55,7 +55,7 @@ Enable or disable some interior related details:
 FranklinAunt.Details.Enable(details, state, refresh)
 ```
 
-|Parameter | Description |Valid values |
+|Parameter | Description | Valid values |
 |-----|------|------|
 | details | Bandana on the bed | `FranklinAunt.Details.bandana` |
 | | Safari mission's bag in the closet | `FranklinAunt.Details.bag` |
@@ -64,7 +64,7 @@ FranklinAunt.Details.Enable(details, state, refresh)
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     FranklinAunt.Style.Set(FranklinAunt.Style.empty)
