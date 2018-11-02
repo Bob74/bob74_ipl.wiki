@@ -1,3 +1,5 @@
+
+# Heists: Yacht
 Getting the main object to interact with the interior:  
 ```Lua
 HeistYacht = exports['bob74_ipl']:GetHeistYachtObject()
@@ -8,7 +10,7 @@ This ipl can be found at:
 
 | X | Y | Z |
 |-----|-----|-----|
-| 3082.3117 | -4717.1191 | 15.2622 |
+| -2043.974 |-1031.582 | 11.981 |
 
 ## Object structure
 ```
