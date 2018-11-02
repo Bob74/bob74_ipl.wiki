@@ -54,14 +54,14 @@ Setting Mr. Jam state:
 Floyd.MrJam.Set(mrJam, refresh)
 ```
 
-|Parameter | Description |Valid values |
+|Parameter | Description | Valid values |
 |-----|------|------|
 | mrJam| Clean or messed up or messed up on the table | `Floyd.MrJam.normal` or `Floyd.MrJam.jammed` or `Floyd.MrJam.jammedOnTable` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
 
-# Default values set by  `bob74_ipl`
+# Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
     Floyd.Style.Set(Floyd.Style.normal)
