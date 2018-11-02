@@ -29,11 +29,12 @@
   * Warehouses
 * DLC: Bikers
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Cocaine-lockup)
-  * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Meth-lab)
-  * [Weed farm](https://github.com/Bob74/bob74_ipl/wiki/Weed-farm)
+  * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Meth-lab)
+  * [Weed farm](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Weed-farm)
   * [Document forgery office](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Document-forgery-office)
   * [Counterfeit cash factory](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Counterfeit-cash-factory)
-  * [Clubhouses]()
+  * [Clubhouse 1](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Clubhouse-1)
+  * [Clubhouse 2](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Clubhouse-2)
 * DLC: Import/Export
 * DLC: Gunrunning
 * DLC: Smuggler's Run
