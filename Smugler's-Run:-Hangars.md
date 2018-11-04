@@ -38,7 +38,7 @@ SmugglerHangar
   |      +-- plain
   |      +-- Set(floor, refresh)
   |      +-- Clear(refresh)
-  |   +-- Decal
+  |   +-- Decals
   |      +-- decal1
   |      +-- decal2
   |      +-- decal3
@@ -115,6 +115,18 @@ SmugglerHangar
 
 ---
 
+## Interior Ipls
+Loading Ipls related files in game:  
+```Lua
+SmugglerHangar.Ipl.Interior.Load()
+```
+---
+
+Removing Ipls from game:  
+```Lua
+SmugglerHangar.Ipl.Interior.Remove()
+```
+
 ## Walls
 Setting the walls color:  
 ```Lua
@@ -149,12 +161,12 @@ SmugglerHangar.Floor.Style.Set(floor, refresh)
 ## Floor's decal
 Setting the floor's center decal:  
 ```Lua
-SmugglerHangar.Floor.Decal.Set(decal, color, refresh)
+SmugglerHangar.Floor.Decals.Set(decal, color, refresh)
 ```
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| decal | Decal on the ground | from `SmugglerHangar.Floor.Style.Decal.decal1` to `SmugglerHangar.Floor.Style.Decal.decal9` |
+| decal | Decal on the ground | from `SmugglerHangar.Floor.Style.Decals.decal1` to `SmugglerHangar.Floor.Style.Decals.decal9` |
 | color | Sable, red, gray | `SmugglerHangar.Colors.colorSet1` |
 | | White, blue, gray | `SmugglerHangar.Colors.colorSet2` |
 | | Gray, orange, blue | `SmugglerHangar.Colors.colorSet3` |
@@ -328,7 +340,7 @@ LoadDefault = function()
     SmugglerHangar.Walls.SetColor(SmugglerHangar.Colors.colorSet1)
     SmugglerHangar.Cranes.Set(SmugglerHangar.Cranes.on, SmugglerHangar.Colors.colorSet1)
     SmugglerHangar.Floor.Style.Set(SmugglerHangar.Floor.Style.plain)
-    SmugglerHangar.Floor.Decal.Set(SmugglerHangar.Floor.Decal.decal1, SmugglerHangar.Colors.colorSet1)
+    SmugglerHangar.Floor.Decals.Set(SmugglerHangar.Floor.Decals.decal1, SmugglerHangar.Colors.colorSet1)
 
     SmugglerHangar.Lighting.Ceiling.Set(SmugglerHangar.Lighting.Ceiling.yellow)
     SmugglerHangar.Lighting.Walls.Set(SmugglerHangar.Lighting.Walls.neutral)
@@ -363,7 +375,7 @@ Citizen.CreateThread(function()
 
     -- Setting the floor
     SmugglerHangar.Floor.Style.Set(SmugglerHangar.Floor.Style.raw)
-    SmugglerHangar.Floor.Decal.Set(SmugglerHangar.Floor.Decal.decal2, SmugglerHangar.Colors.colorSet3)
+    SmugglerHangar.Floor.Decals.Set(SmugglerHangar.Floor.Decals.decal2, SmugglerHangar.Colors.colorSet3)
 
     -- Settings the lights to blue
     SmugglerHangar.Lighting.Ceiling.Set(SmugglerHangar.Lighting.Ceiling.blue)
