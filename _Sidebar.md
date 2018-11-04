@@ -36,6 +36,7 @@
   * [Clubhouse 1](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Clubhouse-1)
   * [Clubhouse 2](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Clubhouse-2)
 * DLC: Import/Export
+  * [Garages](https://github.com/Bob74/bob74_ipl/wiki/Import-Export:-Garages)
 * DLC: Gunrunning
 * DLC: Smuggler's Run
 * DLC: The Doomsday Heist
