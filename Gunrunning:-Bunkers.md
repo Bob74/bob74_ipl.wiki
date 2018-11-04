@@ -65,6 +65,30 @@ GunrunningBunker
 
 ---
 
+## Interior Ipls
+Loading Ipls related files in game:  
+```Lua
+GunrunningBunker.Ipl.Interior.Load()
+```
+---
+
+Removing Ipls from game:  
+```Lua
+GunrunningBunker.Ipl.Interior.Remove()
+```
+
+## Exterior Ipls
+Loading Ipls related files in game:  
+```Lua
+GunrunningBunker.Ipl.Exterior.Load()
+```
+---
+
+Removing Ipls from game:  
+```Lua
+GunrunningBunker.Ipl.Exterior.Remove()
+```
+
 ## Style
 Setting the interior's style:  
 ```Lua
