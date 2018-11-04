@@ -8,7 +8,7 @@ This interior can be found at:
 
 | X | Y | Z |
 |-----|-----|-----|
-| 000 | 000 | 000 |
+| 345.0 | 4842.0 | -60.0 |
 
 ## Object structure
 ```
