@@ -126,7 +126,7 @@ GunrunningBunker.Details.Enable(details, state, refresh)
 # Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
-GunrunningBunker.Ipl.Interior.Load()
+    GunrunningBunker.Ipl.Interior.Load()
     GunrunningBunker.Ipl.Exterior.Load()
 
     GunrunningBunker.Style.Set(GunrunningBunker.Style.default)
