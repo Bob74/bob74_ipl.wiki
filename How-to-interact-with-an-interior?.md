@@ -35,7 +35,7 @@ BikerClubhouse1.Decoration.Set(BikerClubhouse1.Decoration.A, false)
 BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, true)
 ```
 
-The `refresh` argument can be committed. Its default value is `false` (no refresh).
+The `refresh` argument can be removed. Its default value is `false` (no refresh).
 Therefore, these two lines are strictly equal:
 ```Lua
 BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, false)
