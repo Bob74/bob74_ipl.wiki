@@ -37,7 +37,10 @@
   * [Clubhouse 2](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Clubhouse-2)
 * DLC: Import/Export
   * [Garages](https://github.com/Bob74/bob74_ipl/wiki/Import-Export:-Garages)
+  * [Vehicle warehouse](https://github.com/Bob74/bob74_ipl/wiki/Import-Export:-Vehicle-warehouse)
 * DLC: Gunrunning
+  * [Bunkers](https://github.com/Bob74/bob74_ipl/wiki/Gunrunning:-Bunkers)
+  * [Yacht](https://github.com/Bob74/bob74_ipl/wiki/Gunrunning:-Yacht)
 * DLC: Smuggler's Run
 * DLC: The Doomsday Heist
 * DLC: After Hours
