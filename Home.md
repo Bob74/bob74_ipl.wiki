@@ -1,27 +1,10 @@
 Welcome to the bob74_ipl wiki!
 
-- Refresh interior:
+This plugin now allow you to customize every purchasable interiors.  
+It is not mandatory, you can use the plugin as it is without customizing anything.
 
-False by default
+## Quick guide:
+* [How to interact with an interior?](https://github.com/Bob74/bob74_ipl/wiki/How-to-interact-with-an-interior%3F)
+* [Enabling multiple props at once](https://github.com/Bob74/bob74_ipl/wiki/Enabling-multiple-props-at-once)
 
-
-- Enabling multiples props at once: 
- 
-This:  
-```Lua
-        Franklin.Details.Enable(Franklin.Details.flyer, true)
-        Franklin.Details.Enable(Franklin.Details.tux, true)
-        Franklin.Details.Enable(Franklin.Details.tshirt, true)
-        Franklin.Details.Enable(Franklin.Details.bong, true)
-```
-is equal to:  
-```Lua
-        Franklin.Details.Enable({Franklin.Details.flyer, Franklin.Details.tux, Franklin.Details.tshirt, Franklin.Details.bong}, true)
-```
-
-
-You can enable/disable multiple details at once using tables (`{detail1, detail2, etc.}`):  
-ie: Enabling weed on the tables, ceiling and the chairs at once:
-```Lua
-BikerWeedFarm.Details.Enable({BikerWeedFarm.Details.production, BikerWeedFarm.Details.drying, BikerWeedFarm.Details.chairs}, true, false)
-```
+Check the interior you need in the side bar to see what you can customize.
