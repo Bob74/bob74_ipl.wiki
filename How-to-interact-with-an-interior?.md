@@ -1,0 +1,49 @@
+I've exported everything you need to interact with the interior from your own resources.  
+We will use the biker's clubhouse 1 as an example, you can find all functions related to the clubhouse [here](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Clubhouse-1).
+
+---
+
+First, you need to store an object representing the interior:
+```Lua
+BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
+```
+
+Then, you can simple call functions that will directly interact with the interior.  
+In example, lets paint the wall plain brown:
+```Lua
+BikerClubhouse1.Walls.Set(BikerClubhouse1.Walls.plan, BikerClubhouse1.Walls.Color.brown, true)
+```
+
+Note the `true` argument at the end. It is the `refresh` argument. Its purpose is to refresh the interior immediately or not.  
+When you make multiple modifications at once, it is recommended to refresh the interior only after the last modification in order to avoid spamming your client with refresh request.
+
+Like this:
+```Lua
+-- Here we make two modifications
+BikerClubhouse1.Decoration.Set(BikerClubhouse1.Decoration.A, false)
+BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, false)
+
+-- But we only call the refresh at the end
+RefreshInterior(BikerClubhouse1.interiorId)
+```
+
+We could have also written:
+```Lua
+-- Here we make two modifications
+BikerClubhouse1.Decoration.Set(BikerClubhouse1.Decoration.A, false)
+-- We refresh on the last modification by passing "true"
+BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, true)
+```
+
+The `refresh` argument can be committed. Its default value is `false` (no refresh).
+Therefore, these two lines are strictly equal:
+```Lua
+BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, false)
+BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree)
+
+-- The interior is not refreshed, we will need to refresh it later if we want to see the result
+```
+
+And that's barely everything.  
+
+Read carefully the page of the interior you want to customize and have a look at the example at the end of these pages.
