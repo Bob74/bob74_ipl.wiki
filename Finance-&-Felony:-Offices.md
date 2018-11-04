@@ -132,10 +132,31 @@ FinanceOffice1
 ```
 
 ---
+
+## Style
+Setting the interior's style:  
+```Lua
+FinanceOffice1.Style.Set(style, refresh)
+```
+
+|Parameter | Description |Valid values |
+|-----|------|------|
+| style | Warm | `FinanceOffice1.Style.Theme.warm` |
+| | Classical | `FinanceOffice1.Style.Theme.classical` |
+| | Vintage | `FinanceOffice1.Style.Theme.vintage` |
+| | Contrast | `FinanceOffice1.Style.Theme.contrast` |
+| | Rich | `FinanceOffice1.Style.Theme.rich` |
+| | Cool | `FinanceOffice1.Style.Theme.cool` |
+| | Ice | `FinanceOffice1.Style.Theme.ice` |
+| | Conservative | `FinanceOffice1.Style.Theme.conservative` |
+| | Polished | `FinanceOffice1.Style.Theme.polished` |
+| refresh | Refresh the whole interior | `true` or `false` |
+
+
 ## Swag
 Setting the interior's swag:  
 ```Lua
-FinanceOffice1.Strip.Enable(details, state, refresh)
+FinanceOffice1.Swag.Enable(details, state, refresh)
 ```
 
 |Parameter | Description |Valid values |
