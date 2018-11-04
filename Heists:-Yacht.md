@@ -20,7 +20,7 @@ HeistYacht
 ---
 
 ## Enable/Disable
-Enable or disable the red carpet:  
+Enable or disable the yacht:  
 ```Lua
 HeistYacht.Enable(state)
 ```
