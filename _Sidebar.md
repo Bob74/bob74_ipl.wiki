@@ -42,6 +42,7 @@
   * [Bunkers](https://github.com/Bob74/bob74_ipl/wiki/Gunrunning:-Bunkers)
   * [Yacht](https://github.com/Bob74/bob74_ipl/wiki/Gunrunning:-Yacht)
 * DLC: Smuggler's Run
+  * [Hangars](https://github.com/Bob74/bob74_ipl/wiki/Smugler's-Run:-Hangars)
 * DLC: The Doomsday Heist
 * DLC: After Hours
   * Waiting for FiveM support
