@@ -8,7 +8,7 @@ First, you need to store an object representing the interior:
 BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
 ```
 
-Then, you can simple call functions that will directly interact with the interior.  
+Then, you can simply call functions that will directly interact with the interior.  
 In example, lets paint the wall plain brown:
 ```Lua
 BikerClubhouse1.Walls.Set(BikerClubhouse1.Walls.plan, BikerClubhouse1.Walls.Color.brown, true)
