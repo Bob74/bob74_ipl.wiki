@@ -20,7 +20,7 @@ HeistCarrier
 ---
 
 ## Enable/Disable
-Enable or disable the red carpet:  
+Enable or disable the aircraft carrier:  
 ```Lua
 HeistCarrier.Enable(state)
 ```
