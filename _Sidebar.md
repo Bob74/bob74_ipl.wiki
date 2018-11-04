@@ -1,4 +1,5 @@
 * [Home](https://github.com/Bob74/bob74_ipl/wiki)
+  * [How to interact with an interior?](https://github.com/Bob74/bob74_ipl/wiki/How-to-interact-with-an-interior%3F)
 * GTA V
   * [Ammunations](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Ammunations)
   * [Floyd's house](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Floyd's-house)
