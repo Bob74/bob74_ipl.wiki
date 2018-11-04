@@ -225,7 +225,16 @@ Citizen.CreateThread(function()
     BikerWeedFarm.Plant2.Stage.Set(BikerWeedFarm.Plant1.Stage.full)
     BikerWeedFarm.Plant2.Light.Set(BikerWeedFarm.Plant1.Light.basic)
     BikerWeedFarm.Plant2.Hose.Enable(true)
-        
+    
+    -- No other plants
+    BikerWeedFarm.Plant3.Clear(false)
+    BikerWeedFarm.Plant4.Clear(false)
+    BikerWeedFarm.Plant5.Clear(false)
+    BikerWeedFarm.Plant6.Clear(false)
+    BikerWeedFarm.Plant7.Clear(false)
+    BikerWeedFarm.Plant8.Clear(false)
+    BikerWeedFarm.Plant9.Clear(false)
+
     -- Refreshing the interior to the see the result
     RefreshInterior(BikerWeedFarm.interiorId)
 end)
