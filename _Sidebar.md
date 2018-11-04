@@ -44,5 +44,6 @@
 * DLC: Smuggler's Run
   * [Hangars](https://github.com/Bob74/bob74_ipl/wiki/Smugler's-Run:-Hangars)
 * DLC: The Doomsday Heist
+  * [Facility](https://github.com/Bob74/bob74_ipl/wiki/The-Doomsday-Heist:-Facility)
 * DLC: After Hours
   * Waiting for FiveM support
