@@ -80,7 +80,7 @@ Franklin.GlassDoor.Clear(refresh)
 ## Details
 Enable or disable some interior related details:  
 ```Lua
-FranklinAunt.Details.Enable(details, state, refresh)
+Franklin.Details.Enable(details, state, refresh)
 ```
 
 |Parameter | Description | Valid values |
