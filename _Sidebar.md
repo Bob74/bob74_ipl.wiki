@@ -27,6 +27,7 @@
 * DLC: Executives & Other Criminals
   * [Penthouses](https://github.com/Bob74/bob74_ipl/wiki/Executives-&-Other-Criminals:-Penthouses)
 * DLC: Finance & Felony
+  * [Creating an organization](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Organization)
   * [Offices](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Offices)
   * Warehouses
 * DLC: Bikers
