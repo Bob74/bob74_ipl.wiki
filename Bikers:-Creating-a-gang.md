@@ -115,7 +115,7 @@ BikerGang.Clubhouse.Emblem.Enable(state)
 # Example: How to use in your own resources
 ```Lua
 Citizen.CreateThread(function()
-    BikerGang = exports['bob74_ipl.dev']:GetBikerGangObject()
+    BikerGang = exports['bob74_ipl']:GetBikerGangObject()
 
     -- Name
     -------
@@ -144,7 +144,7 @@ Citizen.CreateThread(function()
     BikerGang.Clubhouse.MissionsWall.SetMission(BikerGang.Clubhouse.MissionsWall.Position.left, Clubhouse.MissionsWall.Missions.Titles.byThePound, Clubhouse.MissionsWall.Missions.Descriptions.byThePound, Clubhouse.MissionsWall.Missions.Pictures.byThePound, -423.0253, -1681.888)
 
     -- Here is a custom mission containing the mugshot of the player
-    local pedheadshotTexture = exports['bob74_ipl.dev']:GetPedheadshotTexture(GetPlayerPed(-1))
+    local pedheadshotTexture = exports['bob74_ipl']:GetPedheadshotTexture(GetPlayerPed(-1))
     if (pedheadshotTexture ~= nil) then
         BikerGang.Clubhouse.MissionsWall.SetMission(BikerGang.Clubhouse.MissionsWall.Position.middle, "Objective:", "Find a new president.", pedheadshotTexture, 3000.0, 3000.0)
     end
