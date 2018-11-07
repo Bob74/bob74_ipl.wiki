@@ -7,7 +7,7 @@ Arcadius Business Centre: all 3 garages can be enabled at the same time
 
 Maze Bank Building: only 1 garage at a time
 
-Lom Bank: only 1 garage at a time
+Lom Bank: only 1 garage at a time + Mod shop overlaps with the Office (DLC Finance & Felony)
 
 Maze Bank West: only 1 garage at a time
 ```
