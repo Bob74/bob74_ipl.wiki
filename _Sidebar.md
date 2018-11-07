@@ -30,6 +30,7 @@
   * [Offices](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Offices)
   * Warehouses
 * DLC: Bikers
+  * [Creating a gang](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Creating-a-gang)
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Cocaine-lockup)
   * [Meth lab](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Meth-lab)
   * [Weed farm](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Weed-farm)
