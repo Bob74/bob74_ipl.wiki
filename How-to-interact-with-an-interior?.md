@@ -16,7 +16,7 @@ dependency 'bob74_ipl'
 client_script "client.lua"
 ```
 
-Then you can work on your client script
+Then we can move on the client script.
 
 ## Client file(s)
 You need to store an object representing the interior:
