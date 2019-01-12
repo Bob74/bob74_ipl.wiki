@@ -18,7 +18,7 @@ client_script "client.lua"
 
 Then you can work on your client script
 
-## Client file
+## Client file(s)
 You need to store an object representing the interior:
 ```Lua
 BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
