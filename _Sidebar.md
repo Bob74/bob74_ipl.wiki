@@ -13,9 +13,9 @@
   * [Red carpet](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Red-carpet)
   * [Simeon](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Simeon)
   * [Strip club](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Strip-club)
-  * [Trevor's trailer](https://github.com/Bob74/bob74_ipl/wiki/Trevor's-trailer)
+  * [Trevor's trailer](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Trevor's-trailer)
   * [UFO](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-UFO)
-  * [Zancudo gates](https://github.com/Bob74/bob74_ipl/wiki/Zancudo-Gates)
+  * [Zancudo gates](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Zancudo-Gates)
 * GTA Online
   * [High end apartments](https://github.com/Bob74/bob74_ipl/wiki/GTA-Online:-High-end-apartments)
   * [High end houses](https://github.com/Bob74/bob74_ipl/wiki/GTA-Online:-High-end-houses)
