@@ -52,4 +52,4 @@
 * DLC: The Doomsday Heist
   * [Facility](https://github.com/Bob74/bob74_ipl/wiki/The-Doomsday-Heist:-Facility)
 * DLC: After Hours
-  * Incoming
+  * [Nightclubs](https://github.com/Bob74/bob74_ipl/wiki/After-Hours:-Nightclubs)
