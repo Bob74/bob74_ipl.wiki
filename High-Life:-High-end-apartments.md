@@ -21,7 +21,7 @@ These interiors can be found at:
 | Tinsel Towers, Apt 42 | -614.86 | 40.6783 | 97.60007 |
 | EclipseTowers, Apt 3 | -773.407 | 341.766 | 211.397 |
 | 4 Integrity Way, Apt 28 | -18.07856 | -583.6725 | 79.46569 |
-| | -609.5669 | 51.28212 | -183.9808 |
+| ??? | -609.5669 | 51.28212 | -183.9808 |
 
 ## Object structure
 ```
