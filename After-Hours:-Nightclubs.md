@@ -97,7 +97,7 @@ AfterHoursNightclubs
   |      +-- truck
   |      +-- dryIce
   |      +-- lightRigsOff
-  |      +-- roofLigthsOff
+  |      +-- roofLightsOff
   |      +-- floorTradLights
   |      +-- chest
   |      +-- vaultAmmunations
@@ -384,7 +384,7 @@ AfterHoursNightclubs.Interior.Details.Enable(details, state, refresh)
 | | Truck parked in the garage | `AfterHoursNightclubs.Interior.Details.truck` |
 | | Dry ice machines (no effects) | `AfterHoursNightclubs.Interior.Details.dryIce` |
 | | All light rigs at once but turned off | `AfterHoursNightclubs.Interior.Details.lightRigsOff` |
-| | Fake lights | `AfterHoursNightclubs.Interior.Details.roofLigthsOff` |
+| | Fake lights | `AfterHoursNightclubs.Interior.Details.roofLightsOff` |
 | | Floor lights meant to go with the trad style | `AfterHoursNightclubs.Interior.Details.floorTradLights` |
 | | Chest on the VIP desk | `AfterHoursNightclubs.Interior.Details.chest` |
 | | (inside vault) Ammunations | `AfterHoursNightclubs.Interior.Details.vaultAmmunations` |
