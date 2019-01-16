@@ -16,8 +16,12 @@ These interiors can be found at:
 
 | | X | Y | Z |
 |-----|-----|-----|-----|
-| High end Apartment 1 (4 Integrity Way, Apt 30) | -35.31277 | -580.4199 | 88.71221 |
-| High end Apartment 2 (Dell Perro Heights, Apt 7) | -1477.14 | -538.7499 | 55.5264 |
+| Dell Perro Heights, Apt 4 | -1468.14 | -541.815 | 73.4442 |
+| Richard Majestic, Apt 2 | -915.811 | -379.432 | 113.6748 |
+| Tinsel Towers, Apt 42 | -614.86 | 40.6783 | 97.60007 |
+| EclipseTowers, Apt 3 | -773.407 | 341.766 | 211.397 |
+| 4 Integrity Way, Apt 28 | -18.07856 | -583.6725 | 79.46569 |
+| | -609.5669 | 51.28212 | -183.9808 |
 
 ## Object structure
 ```
