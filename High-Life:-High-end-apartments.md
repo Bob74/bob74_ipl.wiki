@@ -4,11 +4,11 @@ I will be using `HLApartment1` as an example in this documentation. Replace it w
 Getting the main object to interact with the interior:  
 ```Lua
 HLApartment1 = exports['bob74_ipl']:GetHLApartment1Object()
-HLApartment2 = exports['bob74_ipl']:GetGTAOApartmentHi2Object()
-HLApartment3 = exports['bob74_ipl']:GetGTAOApartmentHi3Object()
-HLApartment4 = exports['bob74_ipl']:GetGTAOApartmentHi4Object()
-HLApartment5 = exports['bob74_ipl']:GetGTAOApartmentHi5Object()
-HLApartment6 = exports['bob74_ipl']:GetGTAOApartmentHi6Object()
+HLApartment2 = exports['bob74_ipl']:GetHLApartment2Object()
+HLApartment3 = exports['bob74_ipl']:GetHLApartment3Object()
+HLApartment4 = exports['bob74_ipl']:GetHLApartment4Object()
+HLApartment5 = exports['bob74_ipl']:GetHLApartment5Object()
+HLApartment6 = exports['bob74_ipl']:GetHLApartment6Object()
 ```
 
 ## Coordinates
