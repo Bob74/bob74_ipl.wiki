@@ -401,91 +401,91 @@ AfterHoursNightclubs.Interior.Details.Enable(details, state, refresh)
 ## Lights
 Clear all lights:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Clear()
+AfterHoursNightclubs.Interior.Lights.Clear()
 ```
 
 ### Droplets
 Setting the interior's light:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Droplets.Set(light, refresh)
+AfterHoursNightclubs.Interior.Lights.Droplets.Set(light, refresh)
 ```
 
 |Parameter | Description | Valid values |
 |-----|------|------|
-| light | Yellow droplets | `AfterHoursNightclubs.Interior.Light.Droplets.yellow` |
-| | Green droplets | `AfterHoursNightclubs.Interior.Light.Droplets.green` |
-| | White droplets | `AfterHoursNightclubs.Interior.Light.Droplets.white` |
-| | Purple droplets | `AfterHoursNightclubs.Interior.Light.Droplets.purple` |
+| light | Yellow droplets | `AfterHoursNightclubs.Interior.Lights.Droplets.yellow` |
+| | Green droplets | `AfterHoursNightclubs.Interior.Lights.Droplets.green` |
+| | White droplets | `AfterHoursNightclubs.Interior.Lights.Droplets.white` |
+| | Purple droplets | `AfterHoursNightclubs.Interior.Lights.Droplets.purple` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
 
 Clear the lights:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Droplets.Clear()
+AfterHoursNightclubs.Interior.Lights.Droplets.Clear()
 ```
 
 ### Neons
 Setting the interior's light:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Neons.Set(light, refresh)
+AfterHoursNightclubs.Interior.Lights.Neons.Set(light, refresh)
 ```
 
 |Parameter | Description | Valid values |
 |-----|------|------|
-| light | Yellow neons | `AfterHoursNightclubs.Interior.Light.Neons.yellow` |
-| | White neons | `AfterHoursNightclubs.Interior.Light.Neons.white` |
-| | Purple neons | `AfterHoursNightclubs.Interior.Light.Neons.purple` |
-| | Cyan neons | `AfterHoursNightclubs.Interior.Light.Neons.cyan` |
+| light | Yellow neons | `AfterHoursNightclubs.Interior.Lights.Neons.yellow` |
+| | White neons | `AfterHoursNightclubs.Interior.Lights.Neons.white` |
+| | Purple neons | `AfterHoursNightclubs.Interior.Lights.Neons.purple` |
+| | Cyan neons | `AfterHoursNightclubs.Interior.Lights.Neons.cyan` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
 
 Clear the lights:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Neons.Clear()
+AfterHoursNightclubs.Interior.Lights.Neons.Clear()
 ```
 
 ### Bands
 Setting the interior's light:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Bands.Set(light, refresh)
+AfterHoursNightclubs.Interior.Lights.Bands.Set(light, refresh)
 ```
 
 |Parameter | Description | Valid values |
 |-----|------|------|
-| light | Yellow bands | `AfterHoursNightclubs.Interior.Light.Bands.yellow` |
-| | Green bands | `AfterHoursNightclubs.Interior.Light.Bands.green` |
-| | White bands | `AfterHoursNightclubs.Interior.Light.Bands.white` |
-| | Cyan bands | `AfterHoursNightclubs.Interior.Light.Bands.cyan` |
+| light | Yellow bands | `AfterHoursNightclubs.Interior.Lights.Bands.yellow` |
+| | Green bands | `AfterHoursNightclubs.Interior.Lights.Bands.green` |
+| | White bands | `AfterHoursNightclubs.Interior.Lights.Bands.white` |
+| | Cyan bands | `AfterHoursNightclubs.Interior.Lights.Bands.cyan` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
 
 Clear the lights:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Bands.Clear()
+AfterHoursNightclubs.Interior.Lights.Bands.Clear()
 ```
 
 ### Lasers
 Setting the interior's light:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Lasers.Set(light, refresh)
+AfterHoursNightclubs.Interior.Lights.Lasers.Set(light, refresh)
 ```
 
 |Parameter | Description | Valid values |
 |-----|------|------|
-| light | Yellow lasers | `AfterHoursNightclubs.Interior.Light.Lasers.yellow` |
-| | Green lasers | `AfterHoursNightclubs.Interior.Light.Lasers.green` |
-| | White lasers | `AfterHoursNightclubs.Interior.Light.Lasers.white` |
-| | Purple lasers | `AfterHoursNightclubs.Interior.Light.Lasers.purple` |
+| light | Yellow lasers | `AfterHoursNightclubs.Interior.Lights.Lasers.yellow` |
+| | Green lasers | `AfterHoursNightclubs.Interior.Lights.Lasers.green` |
+| | White lasers | `AfterHoursNightclubs.Interior.Lights.Lasers.white` |
+| | Purple lasers | `AfterHoursNightclubs.Interior.Lights.Lasers.purple` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
 
 Clear the lights:  
 ```Lua
-AfterHoursNightclubs.Interior.Light.Lasers.Clear()
+AfterHoursNightclubs.Interior.Lights.Lasers.Clear()
 ```
 
 ---
