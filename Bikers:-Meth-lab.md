@@ -59,9 +59,9 @@ BikerMethLab.Style.Set(style, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| style | None | `BikerMethLab.Style.none` |
-| | Basic | `BikerMethLab.Style.basic` |
-| | Upgrade | `BikerMethLab.Style.upgrade` |
+| style | Empty lab | `BikerMethLab.Style.none` |
+| | Basic tanks and stuff | `BikerMethLab.Style.basic` |
+| | Upgraded tanks and stuff | `BikerMethLab.Style.upgrade` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ## Security
