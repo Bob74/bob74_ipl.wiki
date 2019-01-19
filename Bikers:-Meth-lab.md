@@ -52,7 +52,7 @@ BikerMethLab.Ipl.Interior.Remove()
 ```
 
 ## Style
-Setting the interior's style:  
+Setting the meth lab tanks and machinery:  
 ```Lua
 BikerMethLab.Style.Set(style, refresh)
 ```
