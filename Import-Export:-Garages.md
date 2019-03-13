@@ -23,24 +23,24 @@ ImportCEOGarage1 = exports['bob74_ipl']:GetImportCEOGarage1Object()
 ## Coordinates
 This interior can be found at:  
 
-| | X | Y | Z |
-|-----|-----|-----|-----|
-| Arcadius Business Centre - Garage 1 | -191.0133 | -579.1428 | 135.0000 |
-| Arcadius Business Centre - Garage 2 | -117.4989 | -568.1132 | 135.0000 |
-| Arcadius Business Centre - Garage 3 | -136.0780 | -630.1852 | 135.0000 |
-| Arcadius Business Centre - Mod shop | -146.6166 | -596.6301 | 166.0000 |
-| Maze Bank Building - Garage 1 | -84.2193 | -823.0851 | 221.0000 |
-| Maze Bank Building - Garage 2 | -69.8627 | -824.7498 | 221.0000 |
-| Maze Bank Building - Garage 3 | -80.4318 | -813.2536 | 221.0000 |
-| Maze Bank Building - Mod shop | -73.9039 | -821.6204 | 284.0000|
-| Lom Bank - Garage 1 | -1581.1120 | -567.2450 | 85.5000 |
-| Lom Bank - Garage 2 | -1568.7390 | -562.0455 | 85.5000 |
-| Lom Bank - Garage 3 | -1563.5570 | -574.4314 | 85.5000 |
-| Lom Bank - Mod shop | -1578.0230 | -576.4251 | 104.2000 |
-| Maze Bank West - Garage 1| -1388.8400 | -478.7402 | 56.1000 |
-| Maze Bank West - Garage 2| -1388.8600 | -478.7574 | 48.1000 |
-| Maze Bank West - Garage 3| -1374.6820 | -474.3586 | 56.1000 |
-| Maze Bank West - Mod shop| -1391.2450 | -473.9638 | 77.2000 |
+| | | X | Y | Z |
+|-----|-----|-----|-----|-----|
+| ImportCEOGarage1.Part.Garage1 | Arcadius Business Centre - Garage 1 | -191.0133 | -579.1428 | 135.0000 |
+| ImportCEOGarage1.Part.Garage2 | Arcadius Business Centre - Garage 2 | -117.4989 | -568.1132 | 135.0000 |
+| ImportCEOGarage1.Part.Garage3 | Arcadius Business Centre - Garage 3 | -136.0780 | -630.1852 | 135.0000 |
+| ImportCEOGarage1.Part.ModShop | Arcadius Business Centre - Mod shop | -146.6166 | -596.6301 | 166.0000 |
+| ImportCEOGarage2.Part.Garage1 | Maze Bank Building - Garage 1 | -84.2193 | -823.0851 | 221.0000 |
+| ImportCEOGarage2.Part.Garage2 | Maze Bank Building - Garage 2 | -69.8627 | -824.7498 | 221.0000 |
+| ImportCEOGarage2.Part.Garage3 | Maze Bank Building - Garage 3 | -80.4318 | -813.2536 | 221.0000 |
+| ImportCEOGarage2.Part.ModShop | Maze Bank Building - Mod shop | -73.9039 | -821.6204 | 284.0000|
+| ImportCEOGarage3.Part.Garage1 | Lom Bank - Garage 1 | -1581.1120 | -567.2450 | 85.5000 |
+| ImportCEOGarage3.Part.Garage2 | Lom Bank - Garage 2 | -1568.7390 | -562.0455 | 85.5000 |
+| ImportCEOGarage3.Part.Garage3 | Lom Bank - Garage 3 | -1563.5570 | -574.4314 | 85.5000 |
+| ImportCEOGarage3.Part.ModShop | Lom Bank - Mod shop | -1578.0230 | -576.4251 | 104.2000 |
+| ImportCEOGarage4.Part.Garage1 | Maze Bank West - Garage 1| -1388.8400 | -478.7402 | 56.1000 |
+| ImportCEOGarage4.Part.Garage2 | Maze Bank West - Garage 2| -1388.8600 | -478.7574 | 48.1000 |
+| ImportCEOGarage4.Part.Garage3 | Maze Bank West - Garage 3| -1374.6820 | -474.3586 | 56.1000 |
+| ImportCEOGarage4.Part.ModShop | Maze Bank West - Mod shop| -1391.2450 | -473.9638 | 77.2000 |
 
 
 ## Object structure
@@ -56,7 +56,7 @@ ImportCEOGarage1
   |   +-- Garage3
   |      +-- interiorId
   |      +-- ipl
-  |   +-- Garage4
+  |   +-- ModShop
   |      +-- interiorId
   |      +-- ipl
   |   +-- Load(part)
