@@ -1,6 +1,11 @@
 Finance & Felony offices are all handled the same way. There are 4 of them, from `FinanceOffice1` to `FinanceOffice4`.
 I will be using `FinanceOffice1` as an example in this documentation. Replace it with the one you need.
 
+**Be careful, some [garages](https://github.com/Bob74/bob74_ipl/wiki/Import-Export:-Garages) will overlaps with the office making it super glitchy.**  
+It is recommended to enable the garages only when the player has left the office.
+
+---
+
 Getting the main object to interact with the interior:  
 ```Lua
 FinanceOffice1 = exports['bob74_ipl']:GetFinanceOffice1Object()
