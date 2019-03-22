@@ -15,6 +15,9 @@ Maze Bank West: only 1 garage at a time
 Office garages are all handled the same way. There are 4 of them, from `ImportCEOGarage1` to `ImportCEOGarage4`.
 I will be using `ImportCEOGarage1` as an example in this documentation. Replace it with the one you need.
 
+**Be careful, some [offices](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Offices) will overlaps with the garages making it super glitchy.**  
+It is recommended to enable the garages only when the player has left the office.
+
 Getting the main object to interact with the interior:  
 ```Lua
 ImportCEOGarage1 = exports['bob74_ipl']:GetImportCEOGarage1Object()
