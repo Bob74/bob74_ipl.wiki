@@ -60,6 +60,17 @@ BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree)
 -- The interior is not refreshed, we will need to refresh it later if we want to see the result
 ```
 
+## Server config
+Be sure to add your new resource to the `server.cfg` file after `bob74_ipl`:
+
+`server.cfg`:
+```
+start bob74_ipl
+start myNewResource
+```
+
+---
+
 And that's barely everything.  
 
 Read carefully the page of the interior you want to customize and have a look at the example at the end of these pages.
