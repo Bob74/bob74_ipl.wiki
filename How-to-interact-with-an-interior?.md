@@ -21,13 +21,21 @@ Then we can move on the client script.
 ## Client file(s)
 You need to store an object representing the interior:
 ```Lua
-BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
+Citizen.CreateThread(function()
+    BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
+    -- ...
+end)
 ```
 
 Then, you can simply call functions that will directly interact with the interior.  
 In example, lets paint the wall plain brown:
 ```Lua
-BikerClubhouse1.Walls.Set(BikerClubhouse1.Walls.plan, BikerClubhouse1.Walls.Color.brown, true)
+Citizen.CreateThread(function()
+    BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
+    
+    BikerClubhouse1.Walls.Set(BikerClubhouse1.Walls.plan, BikerClubhouse1.Walls.Color.brown, true)
+end)
+
 ```
 
 Note the `true` argument at the end. It is the `refresh` argument. Its purpose is to refresh the interior immediately or not.  
@@ -35,20 +43,28 @@ When you make multiple modifications at once, it is recommended to refresh the i
 
 Like this:
 ```Lua
--- Here we make two modifications
-BikerClubhouse1.Decoration.Set(BikerClubhouse1.Decoration.A, false)
-BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, false)
+Citizen.CreateThread(function()
+    BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
+    
+    -- Here we make two modifications
+    BikerClubhouse1.Decoration.Set(BikerClubhouse1.Decoration.A, false)
+    BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, false)
 
--- But we only call the refresh at the end
-RefreshInterior(BikerClubhouse1.interiorId)
+    -- But we only call the refresh at the end
+    RefreshInterior(BikerClubhouse1.interiorId)
+end)
 ```
 
 We could have also written:
 ```Lua
--- Here we make two modifications
-BikerClubhouse1.Decoration.Set(BikerClubhouse1.Decoration.A, false)
--- We refresh on the last modification by passing "true"
-BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, true)
+Citizen.CreateThread(function()
+    BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
+    
+    -- Here we make two modifications
+    BikerClubhouse1.Decoration.Set(BikerClubhouse1.Decoration.A, false)
+    -- We refresh on the last modification by passing "true"
+    BikerClubhouse1.Mural.Set(BikerClubhouse1.Mural.rideFree, true)
+end)
 ```
 
 The `refresh` argument can be removed. Its default value is `false` (no refresh).
