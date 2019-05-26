@@ -23,7 +23,7 @@ You need to store an object representing the interior:
 ```Lua
 Citizen.CreateThread(function()
     BikerClubhouse1 = exports['bob74_ipl']:GetBikerClubhouse1Object()
-    -- ...
+    -- we will add code to interact with this interior below
 end)
 ```
 
