@@ -15,6 +15,8 @@ This ipl can be found at:
 HeistYacht
   +-- ipl
   +-- Enable(state)
+  +-- Water
+  |   +-- Enable
 ```
 
 ---
@@ -30,6 +32,20 @@ HeistYacht.Enable(state)
 | state | Enabled or disabled | `true` or `false` |
 
 ---
+
+
+## Water
+Enable or disable the water inside the yacht hot tub:  
+```Lua
+HeistYacht.Water.Enable(state)
+```
+
+|Parameter | Description |Valid values |
+|-----|------|------|
+| state | Enabled or disabled | `true` or `false` |
+
+---
+
 
 # Default values set by `bob74_ipl`
 ```Lua
