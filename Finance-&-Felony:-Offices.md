@@ -59,6 +59,9 @@ FinanceOffice1
   |         +-- ipl
   |   +-- Set(style, refresh)
   |   +-- Clear()
+  +-- Safe
+  |   +-- Open(doorSide)
+  |   +-- Close(doorSide)
   +-- Swag
   |   +-- Cash
   |      +-- A
