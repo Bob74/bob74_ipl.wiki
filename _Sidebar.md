@@ -11,6 +11,7 @@
   * [Lester's factory](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Lester's-Factory)
   * [Michael's house](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Michael's-house)
   * [North Yankton](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-North-Yankton)
+  * [Pillbox Hospital](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Pillbox-Hospital)
   * [Red carpet](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Red-carpet)
   * [Simeon](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Simeon)
   * [Strip club](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Strip-club)
