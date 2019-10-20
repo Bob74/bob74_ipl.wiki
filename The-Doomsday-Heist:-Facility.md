@@ -71,6 +71,15 @@ DoomsdayFacility
   |   +-- off
   |   +-- Set(cannon, color, refresh)
   |   +-- Clear(refresh)
+  +-- PrivacyGlass
+  |   +-- Bedroom
+  |      +-- Enable(state)
+  |      +-- Control
+  |         +-- Enable(state)
+  |   +-- Lounge
+  |      +-- Enable(state)
+  |      +-- Control
+  |         +-- Enable(state)
   +-- Details
   |   +-- PatherPart
   |      +-- A
@@ -253,6 +262,30 @@ DoomsdayFacility.Cannon.Set(cannon, color, refresh)
 | | Supremacy | `DoomsdayFacility.Colors.supremacy` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
+
+## Privacy glass
+Enable or disable the privacy glass:  
+```Lua
+DoomsdayFacility.PrivacyGlass.Bedroom.Enable(state)
+DoomsdayFacility.PrivacyGlass.Lounge.Enable(state)
+```
+
+| Parameter | Description | Valid values |
+|-----|------|------|
+| state| Enable or disable the glass | `true` or  `false` |
+
+
+## Privacy glass controller
+Enable or disable the privacy glass controller box:  
+```Lua
+DoomsdayFacility.PrivacyGlass.Bedroom.Control.Enable(state)
+DoomsdayFacility.PrivacyGlass.Lounge.Control.Enable(state)
+```
+
+| Parameter | Description | Valid values |
+|-----|------|------|
+| state| Enable or disable the controller| `true` or  `false` |
+
 ## Details
 Enable or disable some interior related details:  
 ```Lua
@@ -368,6 +401,10 @@ Citizen.CreateThread(function()
 
     -- No orbital cannon
     DoomsdayFacility.Cannon.Set(DoomsdayFacility.Cannon.off, DoomsdayFacility.Colors.expertise)
+
+    -- Privacy glass remote
+    DoomsdayFacility.PrivacyGlass.Bedroom.Control.Enable(true)
+    DoomsdayFacility.PrivacyGlass.Lounge.Control.Enable(true)
 
     -- No crew emblem circle
     DoomsdayFacility.Details.Enable(DoomsdayFacility.Details.crewEmblem, false)
