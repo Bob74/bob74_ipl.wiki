@@ -45,6 +45,6 @@ Citizen.CreateThread(function()
     BahamaMamas= exports['bob74_ipl']:GetBahamaMamasObject()
 
     -- Disabling Bahama Mamas
-    BahamaMamas.Enable(false
+    BahamaMamas.Enable(false)
 end)
 ```
