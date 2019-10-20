@@ -15,6 +15,8 @@ This ipl can be found at:
 GunrunningYacht
   +-- ipl
   +-- Enable(state)
+  +-- Water
+  |   +-- Enable
 ```
 
 ---
@@ -23,6 +25,18 @@ GunrunningYacht
 Enable or disable the yacht:  
 ```Lua
 GunrunningYacht.Enable(state)
+```
+
+|Parameter | Description |Valid values |
+|-----|------|------|
+| state | Enabled or disabled | `true` or `false` |
+
+---
+
+## Water
+Enable or disable the water inside the yacht hot tub:  
+```Lua
+GunrunningYacht.Water.Enable(state)
 ```
 
 |Parameter | Description |Valid values |
