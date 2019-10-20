@@ -161,6 +161,17 @@ FinanceOffice1.Style.Set(style, refresh)
 | refresh | Refresh the whole interior | `true` or `false` |
 
 
+## Safe
+Open or close the office safe doors (left or right):  
+```Lua
+FinanceOffice1.Safe.Open(doorSide)
+FinanceOffice1.Safe.Close(doorSide)
+```
+
+|Parameter | Description |Valid values |
+|-----|------|------|
+|doorSide|Door to open or close|`"left"` or `"right"`|
+
 ## Swag
 Setting the interior's swag:  
 ```Lua
