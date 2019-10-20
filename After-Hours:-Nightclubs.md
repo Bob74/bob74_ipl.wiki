@@ -91,6 +91,8 @@ AfterHoursNightclubs
   |      +-- battler
   |      +-- dancer
   |      +-- Enable(trophy, state, color, refresh)
+  |   +-- DryIce
+  |      +-- Enable
   |   +-- Details
   |      +-- clutter
   |      +-- worklamps
@@ -368,6 +370,17 @@ AfterHoursNightclubs.Interior.Trophy.Enable(trophy, state, color, refresh)
 | state | Enabled or disabled | `true` or `false` |
 | color | Bronze, Silver or Gold | `AfterHoursNightclubs.Interior.Trophy.Color.bronze` or `AfterHoursNightclubs.Interior.Trophy.Color.silver` or `AfterHoursNightclubs.Interior.Trophy.Color.gold` |
 | refresh | Refresh the whole interior | `true` or `false` |
+
+
+## Dry ice
+Enable or disable the dry ice emitters:
+```Lua
+AfterHoursNightclubs.Interior.DryIce.Enable(state)
+```
+
+|Parameter | Description |Valid values |
+|-----|------|------|
+| state | Enabled or disabled | `true` or `false` |
 
 
 
