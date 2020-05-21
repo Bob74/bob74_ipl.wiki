@@ -1,15 +1,20 @@
 I've exported everything you need to interact with the interior from your own resources.  
 We will use the biker's clubhouse 1 as an example, you can find all functions related to the clubhouse [here](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Clubhouse-1).
 
-## __resource.lua
+## fxmanifest.lua
 First, it is important to keep in mind that you need to edit the interiors from **your own resource**.  
 Do not edit `bob74_ipl` files unless necessary.  
 
 You resource must set `bob74_ipl` as dependency.
 
-Example of `__resource.lua`:
+Example of `fxmanifest.lua`:
 ```Lua
-resource_manifest_version '05cfa83c-a124-4cfa-a768-c24a5811d8f9'
+fx_version 'bodacious'
+games { 'gta5' }
+
+author 'Me'
+description 'Customize interiors'
+version '1.0.0'
 
 dependency 'bob74_ipl'
 
