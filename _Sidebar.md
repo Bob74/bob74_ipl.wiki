@@ -33,7 +33,7 @@
 * DLC: Finance & Felony
   * [Creating an organization](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Organization)
   * [Offices](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Offices)
-  * Warehouses
+  * [Warehouses](https://github.com/Bob74/bob74_ipl/wiki/Finance-&-Felony:-Warehouses)
 * DLC: Bikers
   * [Creating a gang](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Creating-a-gang)
   * [Cocaine lockup](https://github.com/Bob74/bob74_ipl/wiki/Bikers:-Cocaine-lockup)
