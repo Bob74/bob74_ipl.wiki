@@ -254,8 +254,6 @@ Citizen.CreateThread(function()
     FinanceOffice1.Swag.Enable(FinanceOffice1.Swag.Cash)
 
     -- Enable all paintings
-    FinanceOffice1.Painting.Enable(FinanceOffice1.Painting)
-
-    RefreshInterior(FinanceOffice1.interiorId)
+    FinanceOffice1.Swag.Enable(FinanceOffice1.Painting, true)
 end)
 ```
