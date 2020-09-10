@@ -253,7 +253,7 @@ Citizen.CreateThread(function()
     -- Enable maximum cash
     FinanceOffice1.Swag.Enable(FinanceOffice1.Swag.Cash)
 
-    -- Enable all paintings
+    -- Enable all paintings + Refresh
     FinanceOffice1.Swag.Enable(FinanceOffice1.Painting, true)
 end)
 ```
