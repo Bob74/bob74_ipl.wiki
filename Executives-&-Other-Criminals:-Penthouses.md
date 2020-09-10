@@ -142,9 +142,7 @@ Citizen.CreateThread(function()
     -- Enable a bit of booze bottles
     ExecApartment1.Booze.Enable(ExecApartment1.Booze.A, true)
 
-    -- Maximum amount of cigarettes
-    ExecApartment1.Smoke.Set(ExecApartment1.Smoke.stage3)
-
-    RefreshInterior(ExecApartment1.interiorId)
+    -- Maximum amount of cigarettes + Refresh
+    ExecApartment1.Smoke.Set(ExecApartment1.Smoke.stage3, true)
 end)
 ```
