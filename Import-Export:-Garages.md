@@ -254,10 +254,10 @@ LoadDefault = function()
     ImportCEOGarage1.Part.Load(ImportCEOGarage1.Part.Garage1)
     ImportCEOGarage1.Style.Set(ImportCEOGarage1.Part.Garage1, ImportCEOGarage1.Style.concrete)
     ImportCEOGarage1.Numbering.Set(ImportCEOGarage1.Part.Garage1, ImportCEOGarage1.Numbering.Level1.style1)
-    ImportCEOGarage1.Lighting.Set(ImportCEOGarage1.Part.Garage1, ImportCEOGarage1.Lighting.style1)
+    ImportCEOGarage1.Lighting.Set(ImportCEOGarage1.Part.Garage1, ImportCEOGarage1.Lighting.style1, true)
     
     ImportCEOGarage1.Part.Load(ImportCEOGarage1.Part.ModShop)
-    ImportCEOGarage1.ModShop.Floor.Set(ImportCEOGarage1.ModShop.Floor.default)
+    ImportCEOGarage1.ModShop.Floor.Set(ImportCEOGarage1.ModShop.Floor.default, true)
 end
 ```
 
@@ -279,12 +279,12 @@ Citizen.CreateThread(function()
     -- Numbering style
     ImportCEOGarage1.Numbering.Set(ImportCEOGarage1.Part.Garage2, ImportCEOGarage1.Numbering.Level1.style5)
 
-    -- Lighting style
-    ImportCEOGarage1.Lighting.Set(ImportCEOGarage1.Part.Garage2, ImportCEOGarage1.Lighting.style3)
+    -- Lighting style + Refresh
+    ImportCEOGarage1.Lighting.Set(ImportCEOGarage1.Part.Garage2, ImportCEOGarage1.Lighting.style3, true)
     
     -- Enabling ModShop
     ImportCEOGarage1.Part.Load(ImportCEOGarage1.Part.ModShop)
-    -- with a custom floor
-    ImportCEOGarage1.ModShop.Floor.Set(ImportCEOGarage1.ModShop.Floor.seabed)
+    -- with a custom floor + Refresh
+    ImportCEOGarage1.ModShop.Floor.Set(ImportCEOGarage1.ModShop.Floor.seabed, true)
 end)
 ```
