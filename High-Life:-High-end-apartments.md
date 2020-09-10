@@ -135,7 +135,7 @@ Citizen.CreateThread(function()
     HLApartment1.Booze.Enable(HLApartment1.Booze.A, true)
 
     -- Enable a bit of cigarettes
-    HLApartment1.Smoke.Enable({HLApartment1.Smoke.A, HLApartment1.Smoke.B}, false)
+    HLApartment1.Smoke.Enable({HLApartment1.Smoke.A, HLApartment1.Smoke.B}, true)
 
     RefreshInterior(HLApartment1.interiorId)
 end)
