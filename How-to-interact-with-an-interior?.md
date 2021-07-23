@@ -9,7 +9,7 @@ You resource must set `bob74_ipl` as dependency.
 
 Example of `fxmanifest.lua`:
 ```Lua
-fx_version 'bodacious'
+fx_version 'cerulean'
 games { 'gta5' }
 
 author 'Me'
