@@ -257,3 +257,27 @@ Citizen.CreateThread(function()
     FinanceOffice1.Swag.Enable(FinanceOffice1.Painting, true)
 end)
 ```
+
+## Other examples:
+
+```lua
+-- Adding drug bags
+-- They are divided in 3 parts (A, B and C):
+FinanceOffice1.Swag.Enable(FinanceOffice1.Swag.DrugBags.A, true) -- Enable A
+FinanceOffice1.Swag.Enable(FinanceOffice1.Swag.DrugBags.B, true) -- Enable B
+FinanceOffice1.Swag.Enable(FinanceOffice1.Swag.DrugBags.C, true, true) -- Enable C + Refreshing interior (last `true` parameter)
+
+-- Note: these 3 lines can be written in 1 single line:
+FinanceOffice1.Swag.Enable(FinanceOffice1.Swag.DrugBags, true, true)
+```
+
+```lua
+-- Open safe doors:
+FinanceOffice1.Safe.Open("left")
+FinanceOffice1.Safe.Open("right")
+```
+
+```lua
+-- Add chairs at desks:
+FinanceOffice1.Chairs.Set(FinanceOffice1.Chairs.on, true)
+```
