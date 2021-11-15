@@ -141,7 +141,7 @@ Citizen.CreateThread(function()
 
     -- Setting the first mission (left)
     -- Here I choose to use existing missions ("By the pound")
-    BikerGang.Clubhouse.MissionsWall.SetMission(BikerGang.Clubhouse.MissionsWall.Position.left, Clubhouse.MissionsWall.Missions.Titles.byThePound, Clubhouse.MissionsWall.Missions.Descriptions.byThePound, Clubhouse.MissionsWall.Missions.Pictures.byThePound, -423.0253, -1681.888)
+    BikerGang.Clubhouse.MissionsWall.SetMission(BikerGang.Clubhouse.MissionsWall.Position.left, BikerGang.Clubhouse.MissionsWall.Missions.Titles.byThePound, BikerGang.Clubhouse.MissionsWall.Missions.Descriptions.byThePound, BikerGang.Clubhouse.MissionsWall.Missions.Pictures.byThePound, -423.0253, -1681.888)
 
     -- Here is a custom mission containing the mugshot of the player
     local pedheadshotTexture = exports['bob74_ipl']:GetPedheadshotTexture(GetPlayerPed(-1))
