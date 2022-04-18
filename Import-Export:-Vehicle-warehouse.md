@@ -57,14 +57,14 @@ ImportVehicleWarehouse
 ## Upper level IPL
 Enabling the upper level of the vehicle warehouse:  
 ```Lua
-ImportCEOGarage1.Upper.Ipl.Interior.Load()
+ImportVehicleWarehouse.Upper.Ipl.Interior.Load()
 ```
 
 ---
 
 Removing the upper level:  
 ```Lua
-ImportCEOGarage1.Upper.Ipl.Interior.Remove()
+ImportVehicleWarehouse.Upper.Ipl.Interior.Remove()
 ```
 
 ## Upper level style
@@ -98,14 +98,14 @@ ImportVehicleWarehouse.Upper.Details.Enable(details, state, refresh)
 ## Lower level IPL
 Enabling the lower level of the vehicle warehouse:  
 ```Lua
-ImportCEOGarage1.Lower.Ipl.Interior.Load()
+ImportVehicleWarehouse.Lower.Ipl.Interior.Load()
 ```
 
 ---
 
 Removing the lower level:  
 ```Lua
-ImportCEOGarage1.Lower.Ipl.Interior.Remove()
+ImportVehicleWarehouse.Lower.Ipl.Interior.Remove()
 ```
 
 ## Lower level details
