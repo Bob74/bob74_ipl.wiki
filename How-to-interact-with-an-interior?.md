@@ -89,7 +89,6 @@ Be sure to add your new resource to the `server.cfg` file after `bob74_ipl`:
 ensure bob74_ipl
 ensure myNewResource
 ```
-*for older servers, use the word `start` instead of `ensure` (just use the same word as the resources listed above in the file)*  
 
 ---
 
