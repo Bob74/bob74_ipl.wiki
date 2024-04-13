@@ -30,21 +30,21 @@ DrugWarsFreakshop
 ---
 
 ## Exterior Ipls
-Loading Ipls related files in game:  
+Loading Ipls related files in game:
 
 ```Lua
 DrugWarsFreakshop.Ipl.Load()
 ```
 ---
 
-Removing Ipls from game:  
+Removing Ipls from game:
 ```Lua
 DrugWarsFreakshop.Ipl.Remove()
 ```
 
 
 ## Door
-Setting the garage door
+Setting the garage door:
 ```Lua
 DrugWarsFreakshop.Door.Set(door, refresh)
 ```
