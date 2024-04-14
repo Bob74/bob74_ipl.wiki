@@ -4,6 +4,7 @@
 * GTA V
   * [Ammunations](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Ammunations)
   * [Bahama Mamas](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Bahama-Mamas)
+  * [Cargo ship](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Cargo-ship)
   * [Floyd's house](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Floyd's-house)
   * [Franklin's aunt house](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Franklin's-aunt-house)
   * [Franklin's house](https://github.com/Bob74/bob74_ipl/wiki/GTA-V:-Franklin's-house)
