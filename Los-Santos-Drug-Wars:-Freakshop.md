@@ -17,8 +17,8 @@ DrugWarsFreakshop
   +-- Ipl
   |   +-- Exterior
   |      + ipl
-  |   +-- Load()
-  |   +-- Remove()
+  |      + Load()
+  |      + Remove()
   +-- Door
   |   +-- opened
   |   +-- closed
@@ -39,7 +39,7 @@ DrugWarsFreakshop.Ipl.Load()
 
 Removing Ipls from game:
 ```Lua
-DrugWarsFreakshop.Ipl.Remove()
+DrugWarsFreakshop.Ipl.Exterior.Remove()
 ```
 
 
@@ -60,7 +60,7 @@ DrugWarsFreakshop.Door.Set(door, refresh)
 # Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
-	DrugWarsFreakshop.Ipl.Load()
+	DrugWarsFreakshop.Ipl.Exterior.Load()
 
 	DrugWarsFreakshop.Door.Set(DrugWarsFreakshop.Door.closed, false)
 
@@ -77,7 +77,7 @@ Citizen.CreateThread(function()
     DrugWarsFreakshop = exports['bob74_ipl']:GetDrugWarsFreakshopObject()
 
     -- Disable the exterior
-    DrugWarsFreakshop.Ipl.Remove()
+    DrugWarsFreakshop.Ipl.Exterior.Remove()
 
     -- Open the door garage inside
     DrugWarsFreakshop.Door.Set(DrugWarsFreakshop.Door.opened, true)
