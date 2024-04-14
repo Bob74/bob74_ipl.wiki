@@ -55,3 +55,8 @@
   * [Facility](https://github.com/Bob74/bob74_ipl/wiki/The-Doomsday-Heist:-Facility)
 * DLC: After Hours
   * [Nightclubs](https://github.com/Bob74/bob74_ipl/wiki/After-Hours:-Nightclubs)
+* DLC: Los Santos Drug Wars
+  * [Freakshop](https://github.com/Bob74/bob74_ipl/wiki/Los-Santos-Drug-Wars:-Freakshop)
+  * [Eclipse Boulevard Garage](https://github.com/Bob74/bob74_ipl/wiki/Los-Santos-Drug-Wars:-Eclipse-Boulevard-Garage)
+  * [Acid lab](https://github.com/Bob74/bob74_ipl/wiki/Los-Santos-Drug-Wars:-Acid-lab)
+  * [Train crash](https://github.com/Bob74/bob74_ipl/wiki/Los-Santos-Drug-Wars:-Train-crash)
