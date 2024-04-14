@@ -33,7 +33,7 @@ DrugWarsFreakshop
 Loading Ipls related files in game:
 
 ```Lua
-DrugWarsFreakshop.Ipl.Load()
+DrugWarsFreakshop.Ipl.Exterior.Load()
 ```
 ---
 
