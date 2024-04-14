@@ -113,17 +113,17 @@ DrugWarsGarage.Tint.SetColor(color, refresh)
 
 |Parameter | Description |Valid values |
 |-----|------|------|
-| color| White| `DrugWarsGarage.Tint.white` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
-| | Gray| `DrugWarsGarage.Tint.gray` |
+| color| White | `DrugWarsGarage.Tint.white` |
+| | Gray | `DrugWarsGarage.Tint.gray` |
+| | Black | `DrugWarsGarage.Tint.black` |
+| | Purple | `DrugWarsGarage.Tint.purple` |
+| | Orange | `DrugWarsGarage.Tint.orange` |
+| | Yellow | `DrugWarsGarage.Tint.yellow` |
+| | Blue | `DrugWarsGarage.Tint.blue` |
+| | Red | `DrugWarsGarage.Tint.red` |
+| | Green | `DrugWarsGarage.Tint.green` |
+| | Light blue | `DrugWarsGarage.Tint.lightBlue` |
+| | Light green | `DrugWarsGarage.Tint.lightGreen` |
 | refresh | Refresh the whole interior | `true` or `false` |
 
 ---
