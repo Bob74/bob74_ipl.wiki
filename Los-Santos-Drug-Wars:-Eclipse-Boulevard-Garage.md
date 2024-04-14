@@ -17,8 +17,8 @@ DrugWarsGarage
   +-- Ipl
   |   +-- Exterior
   |      + ipl
-  |   +-- Load()
-  |   +-- Remove()
+  |      + Load()
+  |      + Remove()
   +-- Banner
   |   +-- model
   |   +-- position
@@ -61,13 +61,13 @@ DrugWarsGarage
 Loading Ipls related files in game:  
 
 ```Lua
-DrugWarsGarage.Ipl.Load()
+DrugWarsGarage.Ipl.Exterior.Load()
 ```
 ---
 
 Removing Ipls from game:  
 ```Lua
-DrugWarsGarage.Ipl.Remove()
+DrugWarsGarage.Ipl.Exterior.Remove()
 ```
 
 ## Banner
@@ -131,7 +131,7 @@ DrugWarsGarage.Tint.SetColor(color, refresh)
 # Default values set by `bob74_ipl`
 ```Lua
 LoadDefault = function()
-    DrugWarsGarage.Ipl.Load()
+    DrugWarsGarage.Ipl.Exterior.Load()
     DrugWarsGarage.Banner.Hide()
 
     DrugWarsGarage.Numbering.Set(DrugWarsGarage.Numbering.level1, false)
@@ -151,7 +151,7 @@ Citizen.CreateThread(function()
     DrugWarsGarage = exports['bob74_ipl']:GetDrugWarsGarageObject()
 
     -- Disable the exterior
-    DrugWarsGarage.Ipl.Remove()
+    DrugWarsGarage.Ipl.Exterior.Remove()
 
     -- Set the interior style
     DrugWarsGarage.Style.Set(DrugWarsGarage.Style.industrial, false)
