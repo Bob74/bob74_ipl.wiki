@@ -61,3 +61,6 @@
   * [Eclipse Boulevard Garage](https://github.com/Bob74/bob74_ipl/wiki/Los-Santos-Drug-Wars:-Eclipse-Boulevard-Garage)
   * [Acid lab](https://github.com/Bob74/bob74_ipl/wiki/Los-Santos-Drug-Wars:-Acid-lab)
   * [Train crash](https://github.com/Bob74/bob74_ipl/wiki/Los-Santos-Drug-Wars:-Train-crash)
+* DLC: San Andreas Mercenaries
+  * [Vinewood Car Club](https://github.com/Bob74/bob74_ipl/wiki/San-Andreas-Mercenaries:-Vinewood-Car-Club)
+  * [Fort Zancudo Lab](https://github.com/Bob74/bob74_ipl/wiki/San-Andreas-Mercenaries:-Fort-Zancudo-Lab)
