@@ -4,7 +4,7 @@ DrugWarsTrainCrash = exports['bob74_ipl']:GetDrugWarsTrainCrashObject()
 ```
 
 ## Coordinates
-This interior can be found at:  
+This ipl can be found at:  
 
 | X | Y | Z |
 |-----|-----|-----|
