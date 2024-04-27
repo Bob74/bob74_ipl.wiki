@@ -64,3 +64,7 @@
 * DLC: San Andreas Mercenaries
   * [Vinewood Car Club](https://github.com/Bob74/bob74_ipl/wiki/San-Andreas-Mercenaries:-Vinewood-Car-Club)
   * [Fort Zancudo Lab](https://github.com/Bob74/bob74_ipl/wiki/San-Andreas-Mercenaries:-Fort-Zancudo-Lab)
+* DLC: The Chop Shop
+  * [Salvage Yard](https://github.com/Bob74/bob74_ipl/wiki/The-Chop-Shop:-Salvage-Yard)
+  * [Cargo ship](https://github.com/Bob74/bob74_ipl/wiki/The-Chop-Shop:-Cargo-ship)
+  * [Lifeguard](https://github.com/Bob74/bob74_ipl/wiki/The-Chop-Shop:-Lifeguard)
