@@ -68,3 +68,6 @@
   * [Salvage Yard](https://github.com/Bob74/bob74_ipl/wiki/The-Chop-Shop:-Salvage-Yard)
   * [Cargo ship](https://github.com/Bob74/bob74_ipl/wiki/The-Chop-Shop:-Cargo-ship)
   * [Lifeguard](https://github.com/Bob74/bob74_ipl/wiki/The-Chop-Shop:-Lifeguard)
+* DLC: Bottom Dollar Bounties
+  * [Aircraft carrier](https://github.com/Bob74/bob74_ipl/wiki/Bottom-Dollar-Bounties:-Aircraft-carrier)
+  * [Bail office](https://github.com/Bob74/bob74_ipl/wiki/Bottom-Dollar-Bounties:-Bail-office)
